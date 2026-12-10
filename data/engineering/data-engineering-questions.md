@@ -68,4 +68,4 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - 3. This address no longer opens: https://blog.panoply.io/etl-vs-elt-the-difference-is-in-the-how
-- Can you explain the parquet file format? This address no longer opens: https://parquet.apache.org/documentation/latest/
+- Can you explain the parquet file format? This address no longer opens: https://parquet.apache.org/docs/
