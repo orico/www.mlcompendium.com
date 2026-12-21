@@ -24,7 +24,7 @@ The [Simple explanation](https://medium.com/@dmonn/what-are-variational-autoenco
 
 At language scale, Optimus - [pretrained VAE](https://github.com/ophiry/Optimus) is the first large-scale pre-trained VAE language model. Its [paper](https://arxiv.org/abs/2004.04092) is Optimus: Organizing Sentences via Pre-trained Modeling of a Latent Space, and the [Microsoft blog](https://www.microsoft.com/en-us/research/blog/a-deep-generative-model-trifecta-three-advances-that-work-towards-harnessing-large-scale-power/) places Optimus next to FQ-GAN and Prevalent as advances in large-scale deep generative models.
 
-![](<../.gitbook/assets/image).png>)
+![](<../.gitbook/assets/image (42).png>)
 
 See also [Cleaning Data With AI Denoisers](https://pub.towardsai.net/cleaning-data-with-ai-denoisers-be1bdea0fe20) (October 2024), on reducing noise in images, audio, and video beyond traditional filters and statistical methods.
 
