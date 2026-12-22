@@ -14,4 +14,4 @@ The same thinking applies one level up, to the platform that serves those produc
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- build a data platform as a product. This address no longer opens: https://web.archive.org/web/20220707112131/https://productcoalition.com/how-to-design-and-build-a-data-platform-as-a-product-d22329ff5a3f
+- build a data platform as a product. This address no longer opens: https://productcoalition.com/how-to-design-and-build-a-data-platform-as-a-product-d22329ff5a3f [found on archive](https://web.archive.org/web/20220707112131/https://productcoalition.com/how-to-design-and-build-a-data-platform-as-a-product-d22329ff5a3f)

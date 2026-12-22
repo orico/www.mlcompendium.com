@@ -34,7 +34,7 @@ With a model and data in hand, the next layer is the libraries that turn a model
 
 The same notes are in [Agents](agents.md) and [RAG](rag.md).
 
-[Scikit-LLM](https://github.com/fnnx-ai/scikit-llm) integrates LLMs into scikit-learn. [LangChain](https://web.archive.org/web/20230611173102/https://python.langchain.com/en/latest/index.html) is the framework most of the other tools here orbit; its documentation now leads with create_agent, a minimal, configurable agent harness composed from a model, tools, a prompt, and middleware. To learn it, [An amazing tutorial](http://web.archive.org/web/20260506162130/https://www.python-engineer.com/posts/langchain-crash-course/) is the archived crash course on building applications powered by large language models, and Patrick Loeber's matching video, "LangChain Crash Course - Build apps with language models", is in [Youtube](https://www.youtube.com/watch?v=LbT1yp6quS8). The course walks through LangChain's parts in this order:
+[Scikit-LLM](https://github.com/fnnx-ai/scikit-llm) integrates LLMs into scikit-learn. [LangChain](https://python.langchain.com/en/latest/index.html) [found on archive](https://web.archive.org/web/20230611173102/https://python.langchain.com/en/latest/index.html) is the framework most of the other tools here orbit; its documentation now leads with create_agent, a minimal, configurable agent harness composed from a model, tools, a prompt, and middleware. To learn it, [An amazing tutorial](http://web.archive.org/web/20260506162130/https://www.python-engineer.com/posts/langchain-crash-course/) is the archived crash course on building applications powered by large language models, and Patrick Loeber's matching video, "LangChain Crash Course - Build apps with language models", is in [Youtube](https://www.youtube.com/watch?v=LbT1yp6quS8). The course walks through LangChain's parts in this order:
 
  - LLMs
  - Prompt Templates
@@ -72,7 +72,7 @@ A built application still has to be measured, and for RAG applications the judge
 
 ## Guardrails
 
-Evaluation tells you what went wrong afterward; guardrails stop it at run time. [GuardrailsAI](https://web.archive.org/web/20251016153222/https://hub.guardrailsai.com/) is the Guardrails Hub from Guardrails AI.
+Evaluation tells you what went wrong afterward; guardrails stop it at run time. [GuardrailsAI](https://hub.guardrailsai.com/) [found on archive](https://web.archive.org/web/20251016153222/https://hub.guardrailsai.com/) is the Guardrails Hub from Guardrails AI.
 
  <figure><img src="../.gitbook/assets/image (50).png" alt=""><figcaption><p>GuardrailsAI</p></figcaption></figure>
 
@@ -144,5 +144,5 @@ The same builds end up as assistants people share. [flowGPT](https://flowgpt.com
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- An amazing tutorial in Youtube by Patrick Loeber. This address no longer opens: https://web.archive.org/web/20260506162130/https://www.python-engineer.com/posts/langchain-crash-course/
+- An amazing tutorial in Youtube by Patrick Loeber. This address no longer opens: https://www.python-engineer.com/posts/langchain-crash-course/ [found on archive](https://web.archive.org/web/20260506162130/https://www.python-engineer.com/posts/langchain-crash-course/)
 - (great) a gentle intro to LLMs and Langchain. This address no longer opens: https://towardsdatascience.com/a-gentle-intro-to-chaining-llms-agents-and-utils-via-langchain-16cd385fca81

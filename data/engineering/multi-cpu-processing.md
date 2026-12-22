@@ -24,4 +24,4 @@ Processes are one answer; the last one is not to wait at all. [Async (multi proc
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Dask vs swifter vs vectorize. This address no longer opens: https://web.archive.org/web/20210724011513/https://gdcoder.com/speed-up-pandas-apply-function-using-dask-or-swifter-tutorial/
+- Dask vs swifter vs vectorize. This address no longer opens: https://gdcoder.com/speed-up-pandas-apply-function-using-dask-or-swifter-tutorial/ [found on archive](https://web.archive.org/web/20210724011513/https://gdcoder.com/speed-up-pandas-apply-function-using-dask-or-swifter-tutorial/)

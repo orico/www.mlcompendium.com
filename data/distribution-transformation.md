@@ -71,5 +71,5 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - here is a new one. This address no longer opens: https://towardsdatascience.com/box-cox-transformation-explained-51d745e34203
-- details here. This address no longer opens: https://web.archive.org/web/20171217230101/http://shahramabyari.com:80/2015/12/21/data-preparation-for-predictive-modeling-resolving-skewness/
+- details here. This address no longer opens: http://shahramabyari.com/2015/12/21/data-preparation-for-predictive-modeling-resolving-skewness/ [found on archive](https://web.archive.org/web/20171217230101/http://shahramabyari.com:80/2015/12/21/data-preparation-for-predictive-modeling-resolving-skewness/)
 - What is chi-square and what is a null hypothesis, and how do we calculate observed vs expected and check if we can reject the null and get significant difference. This address no longer opens: https://medium.com/greyatom/goodness-of-fit-using-chi-square-be5bba375caf

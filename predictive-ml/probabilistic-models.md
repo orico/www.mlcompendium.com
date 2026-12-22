@@ -118,12 +118,12 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 - Vidhya on NB. This address no longer opens: https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c
 - very nice presentation. This address no longer opens: http://chem-eng.utoronto.ca/~datamining/Presentations/Bayesian_Belief_Network.pdf
-- 1. This address no longer opens: https://web.archive.org/web/20220401081734/http://gekkoquant.com/2014/05/18/hidden-markov-models-model-description-part-1-of-4/
-- 2. This address no longer opens: https://web.archive.org/web/20220308102514/http://gekkoquant.com/2014/05/26/hidden-markov-models-forward-viterbi-algorithm-part-2-of-4/
-- 3. This address no longer opens: https://web.archive.org/web/20210507023556/http://gekkoquant.com/2014/09/07/hidden-markov-models-examples-in-r-part-3-of-4/
-- 4. This address no longer opens: https://web.archive.org/web/20220628004938/http://gekkoquant.com/2015/02/01/hidden-markov-models-trend-following-sharpe-ratio-3-1-part-4-of-4/
+- 1. This address no longer opens: http://gekkoquant.com/2014/05/18/hidden-markov-models-model-description-part-1-of-4/ [found on archive](https://web.archive.org/web/20220401081734/http://gekkoquant.com/2014/05/18/hidden-markov-models-model-description-part-1-of-4/)
+- 2. This address no longer opens: http://gekkoquant.com/2014/05/26/hidden-markov-models-forward-viterbi-algorithm-part-2-of-4/ [found on archive](https://web.archive.org/web/20220308102514/http://gekkoquant.com/2014/05/26/hidden-markov-models-forward-viterbi-algorithm-part-2-of-4/)
+- 3. This address no longer opens: http://gekkoquant.com/2014/09/07/hidden-markov-models-examples-in-r-part-3-of-4/ [found on archive](https://web.archive.org/web/20210507023556/http://gekkoquant.com/2014/09/07/hidden-markov-models-examples-in-r-part-3-of-4/)
+- 4. This address no longer opens: http://gekkoquant.com/2015/02/01/hidden-markov-models-trend-following-sharpe-ratio-3-1-part-4-of-4/ [found on archive](https://web.archive.org/web/20220628004938/http://gekkoquant.com/2015/02/01/hidden-markov-models-trend-following-sharpe-ratio-3-1-part-4-of-4/)
 - Intro to HMM. This address no longer opens: https://towardsdatascience.com/introduction-to-hidden-markov-models-cd2c93e6b781
-- HMM with sklearn and networkx. This address no longer opens: https://web.archive.org/web/20250520090356/https://www.blackarbs.com/blog/introduction-hidden-markov-models-python-networkx-sklearn/2/9/2017
-- HMM in weka, with github, working on 7.3, not on 9.1. This address no longer opens: https://web.archive.org/web/20190908173624/http://www.doc.gold.ac.uk:80/~mas02mg/software/hmmweka/index.html
+- HMM with sklearn and networkx. This address no longer opens: http://www.blackarbs.com/blog/introduction-hidden-markov-models-python-networkx-sklearn/2/9/2017 [found on archive](https://web.archive.org/web/20250520090356/https://www.blackarbs.com/blog/introduction-hidden-markov-models-python-networkx-sklearn/2/9/2017)
+- HMM in weka, with github, working on 7.3, not on 9.1. This address no longer opens: http://www.doc.gold.ac.uk/~mas02mg/software/hmmweka/index.html [found on archive](https://web.archive.org/web/20190908173624/http://www.doc.gold.ac.uk:80/~mas02mg/software/hmmweka/index.html)
 - Machine learning - a probabilistic approach, david barber.. This address no longer opens: https://pdfs.semanticscholar.org/a632/9a41ee67fae978ccac1e37370f074497a4fe.pdf
-- complementing SLIDE presentation. This address no longer opens: https://web.archive.org/web/20220812201621/https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies
+- complementing SLIDE presentation. This address no longer opens: https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies [found on archive](https://web.archive.org/web/20220812201621/https://www.slideshare.net/GiladBarkan/bayesian-belief-networks-for-dummies)

@@ -4,7 +4,7 @@ Logs need a stack that can search and visualize them. This page explains Elastic
 
 The same notes are in [Logs](logs.md).
 
-The definition comes from the vendor. [Elastic on ELK](https://web.archive.org/web/20230731110033/https://www.elastic.co/what-is/elk-stack) describes the stack as a way to reliably and securely take data from any source, in any format, then search, analyze, and visualize it in real time, and names the three parts:
+The definition comes from the vendor. [Elastic on ELK](https://www.elastic.co/what-is/elk-stack) [found on archive](https://web.archive.org/web/20230731110033/https://www.elastic.co/what-is/elk-stack) describes the stack as a way to reliably and securely take data from any source, in any format, then search, analyze, and visualize it in real time, and names the three parts:
 
  > **So, what is the ELK Stack?** "ELK" is the acronym for three open source projects: Elasticsearch, Logstash, and Kibana. Elasticsearch is a search and analytics engine. Logstash is a server‑side data processing pipeline that ingests data from multiple sources simultaneously, transforms it, and then sends it to a "stash" like Elasticsearch. Kibana lets users visualize data with charts and graphs in Elasticsearch. The Elastic Stack is the next evolution of the ELK Stack.
 

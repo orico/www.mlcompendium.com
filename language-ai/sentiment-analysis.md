@@ -59,8 +59,8 @@ The reference paper that grounds the tweet datasets above is Alexander Pak and P
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Sentiwordnet – mapping wordnet senses to a polarity model: SentiWordnet Site This address no longer opens: https://web.archive.org/web/20200718083253/http://sentiwordnet.isti.cnr.it:80/
-- Text blob classification This address no longer opens: https://web.archive.org/web/20260120051212/https://rwet.decontextualize.com/book/textblob/
+- Sentiwordnet – mapping wordnet senses to a polarity model: SentiWordnet Site This address no longer opens: http://sentiwordnet.isti.cnr.it/ [found on archive](https://web.archive.org/web/20200718083253/http://sentiwordnet.isti.cnr.it:80/)
+- Text blob classification This address no longer opens: http://rwet.decontextualize.com/book/textblob/ [found on archive](https://web.archive.org/web/20260120051212/https://rwet.decontextualize.com/book/textblob/)
 - presentation This address no longer opens: https://web.stanford.edu/class/cs124/lec/sentiment.pdf
 - Vader/Sentiwordnet/etc python code examples - possibly good for ensembles. This address now points to an unrelated site: https://nlpforhackers.io/sentiment-analysis-intro/
-- More code. This address now points to an unrelated site: https://web.archive.org/web/20230607145451/https://textminingonline.com/getting-started-with-textblob
+- More code. This address now points to an unrelated site: https://textminingonline.com/getting-started-with-textblob [found on archive](https://web.archive.org/web/20230607145451/https://textminingonline.com/getting-started-with-textblob)

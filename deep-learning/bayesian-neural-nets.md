@@ -54,7 +54,7 @@ model = keras.Model(inputs, outputs)“
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 - Towards Data Science: is-your-algorithm-confident-enough-1b20dfe2db08. This address no longer opens: https://towardsdatascience.com/is-your-algorithm-confident-enough-1b20dfe2db08
-- BNN. This address no longer opens: https://web.archive.org/web/20220703063355/https://eng.uber.com/neural-networks-uncertainty-estimation/
-- Neural networks. This address no longer opens: https://web.archive.org/web/20220703055104/https://eng.uber.com/neural-networks/
-- blog post. This address no longer opens: https://web.archive.org/web/20221205124333/http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html
+- BNN. This address no longer opens: https://eng.uber.com/neural-networks-uncertainty-estimation/ [found on archive](https://web.archive.org/web/20220703063355/https://eng.uber.com/neural-networks-uncertainty-estimation/)
+- Neural networks. This address no longer opens: https://eng.uber.com/neural-networks/ [found on archive](https://web.archive.org/web/20220703055104/https://eng.uber.com/neural-networks/)
+- blog post. This address no longer opens: http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html [found on archive](https://web.archive.org/web/20221205124333/http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html)
 - Phd Thesis by Yarin. This address no longer opens: http://mlg.eng.cam.ac.uk/yarin/blog_2248.html?fref=gc&dti=999449923520287

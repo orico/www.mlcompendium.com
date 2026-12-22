@@ -38,7 +38,7 @@ Past the libraries, the machine decides the rest, and the first choice is GPU ve
 
 ### Cloud providers
 
-Renting the hardware brings its own comparison, the hardware benchmarks across cloud providers from the gensim series. [Part 1](https://web.archive.org/web/20250119194505/https://rare-technologies.com/machine-learning-hardware-benchmarks/) and [part 2 y gensim](https://web.archive.org/web/20241214064903/https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) were that series; both addresses now open PII Tools, a product for analyzing personal data and sensitive information at scale, not the benchmarks.
+Renting the hardware brings its own comparison, the hardware benchmarks across cloud providers from the gensim series. [Part 1](https://rare-technologies.com/machine-learning-hardware-benchmarks/) [found on archive](https://web.archive.org/web/20250119194505/https://rare-technologies.com/machine-learning-hardware-benchmarks/) and [part 2 y gensim](https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) [found on archive](https://web.archive.org/web/20241214064903/https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) were that series; both addresses now open PII Tools, a product for analyzing personal data and sensitive information at scale, not the benchmarks.
 
 ### Platforms
 
@@ -60,7 +60,7 @@ For English understanding, the standard leaderboard is GLUE and its successor. T
 
 ### State of the art in AI
 
-Beyond single leaderboards, state of the art can be tracked across the field, in terms of [domain X datasets](https://web.archive.org/web/20231208081610/https://www.stateoftheart.ai/).
+Beyond single leaderboards, state of the art can be tracked across the field, in terms of [domain X datasets](https://www.stateoftheart.ai/) [found on archive](https://web.archive.org/web/20231208081610/https://www.stateoftheart.ai/).
 
 ### Scaling networks and predicting performance of NN
 
@@ -76,6 +76,6 @@ The last comparison is forward-looking: predicting train time and accuracy befor
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Another comparison (NumPy BLAS). This address no longer opens: https://web.archive.org/web/20230130105308/http://www.markus-beuckelmann.de/blog/boosting-numpy-blas.html
-- EFF FF Benchmarks in AI. This address no longer opens: https://web.archive.org/web/20241125082507/https://www.eff.org/ai/metrics
-- Cntk vs tensorflow. This address no longer opens: https://web.archive.org/web/20190529221959/https://minimaxir.com/2017/06/keras-cntk/
+- Another comparison (NumPy BLAS). This address no longer opens: http://markus-beuckelmann.de/blog/boosting-numpy-blas.html [found on archive](https://web.archive.org/web/20230130105308/http://www.markus-beuckelmann.de/blog/boosting-numpy-blas.html)
+- EFF FF Benchmarks in AI. This address no longer opens: https://www.eff.org/ai/metrics [found on archive](https://web.archive.org/web/20241125082507/https://www.eff.org/ai/metrics)
+- Cntk vs tensorflow. This address no longer opens: http://minimaxir.com/2017/06/keras-cntk/ [found on archive](https://web.archive.org/web/20190529221959/https://minimaxir.com/2017/06/keras-cntk/)

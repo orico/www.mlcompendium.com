@@ -10,7 +10,7 @@ A new product manager first needs to know what the job is and what good looks li
 
 [A living list of product management resources](https://artplusmarketing.com/a-living-list-of-product-management-resources-c5dddbff8b12) was the running list to start from; that address now returns the HackerNoon AI Image Gallery instead of the list, so treat it as a pointer to look for rather than a page to read.
 
-[Good Product Manager/Bad Product Manager](https://web.archive.org/web/20230330125417/https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
+[Good Product Manager/Bad Product Manager](https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) [found on archive](https://web.archive.org/web/20230330125417/https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
 
 Next to that old playbook sits a founder's counterweight: [Do Things that Don't Scale](http://paulgraham.com/ds.html) is Paul Graham's essay of that title.
 
@@ -26,7 +26,7 @@ Two longer reading lists extend this one. [https://medium.com/@sebastienphl/my-p
 
 For the step into the role itself, [https://medium.com/pminsider/preparing-for-pm-interviews-how-to-get-there-in-15-20-hours-193f6fcbf606](https://medium.com/pminsider/preparing-for-pm-interviews-how-to-get-there-in-15-20-hours-193f6fcbf606) is about preparing for PM interviews in 15-20 hours.
 
-The beginner list closes on the smallest version of the job: [Minimum Viable Product Manager](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421).
+The beginner list closes on the smallest version of the job: [Minimum Viable Product Manager](https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421) [found on archive](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421).
 
 ## Outcomes
 
@@ -62,13 +62,13 @@ After fit, the advanced reading list goes deeper on research, decisions, and pri
 
 Research comes first. [https://medium.com/pminsider/usability-pro-tips-7b4eb2cc63c4](https://medium.com/pminsider/usability-pro-tips-7b4eb2cc63c4) is 10 usability testing pro-tips, written as the advice given to a colleague who asked for them. Asking better research questions is the next step, and its source is kept at the end of the page.
 
-The list then turns to the people doing the job. [https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is about managing and developing product managers.
+The list then turns to the people doing the job. [https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6](https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) [found on archive](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is about managing and developing product managers.
 
 [https://medium.com/product-manager-hq/product-managers-are-also-products-bfba0c19636d](https://medium.com/product-manager-hq/product-managers-are-also-products-bfba0c19636d) argues that product managers are also products.
 
-From people it moves to how they think. [https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is product management mental models for everyone.
+From people it moves to how they think. [https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b](https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) [found on archive](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is product management mental models for everyone.
 
-[https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is about making good decisions as a product manager.
+[https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) [found on archive](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is about making good decisions as a product manager.
 
 User stories, how? is the open question here; its source is kept at the end of the page.
 
@@ -118,7 +118,7 @@ The same advanced-list sources come back with the author's own one-line takeaway
 
 User stories, how? stays an open question.
 
-[Long and complex theory about how to do good or bad decisions](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is the decisions essay, and [Modes of product management](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is the mental-models one.
+[Long and complex theory about how to do good or bad decisions](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) [found on archive](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is the decisions essay, and [Modes of product management](https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) [found on archive](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is the mental-models one.
 
 Fit returns as well: [Achieve product market fit, a product that satisfies the market](https://www.forbes.com/sites/hayleyleibson/2018/01/18/how-to-achieve-product-market-fit/#237def48476b), 2. (the second source is kept at the end of the page).
 
@@ -126,7 +126,7 @@ On research, the takeaway is [Dont ask your users if they like it, let them say 
 
 Asking better research questions remains the companion skill.
 
-On people, [Managing pms](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is the management essay again.
+On people, [Managing pms](https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) [found on archive](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is the management essay again.
 
 For a shared language, [Visual vocabulary for product building - lots of theory and figures](https://productlogic.org/2014/09/13/the-product-triangle-a-visual-vocabulary-for-product-building/) starts from the point that there is no formula product builders can apply to create thriving products.
 
@@ -145,13 +145,13 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - https://vimeo.com/228831629, don't get stuck. This video is gone: https://vimeo.com/228831629
-- Which idea is better? Compare them. This address no longer opens: https://web.archive.org/web/20191002101242/https://www.mindtheproduct.com/2017/10/critical-thinking-product-teams-teresa-torres/?utm_campaign=coschedule&utm_source=twitter&utm_medium=MindTheProduct&utm_content=Critical%20Thinking%20for%20Product%20Teams%20by%20Teresa%20Torres
+- Which idea is better? Compare them. This address no longer opens: https://www.mindtheproduct.com/2017/10/critical-thinking-product-teams-teresa-torres/?utm_campaign=coschedule&utm_source=twitter&utm_medium=MindTheProduct&utm_content=Critical%20Thinking%20for%20Product%20Teams%20by%20Teresa%20Torres [found on archive](https://web.archive.org/web/20191002101242/https://www.mindtheproduct.com/2017/10/critical-thinking-product-teams-teresa-torres/?utm_campaign=coschedule&utm_source=twitter&utm_medium=MindTheProduct&utm_content=Critical%20Thinking%20for%20Product%20Teams%20by%20Teresa%20Torres)
 - Design docs for products. This address no longer opens: https://productcoalition.com/how-i-formulate-and-use-my-product-requirement-docs-c52692564d0e
 - User stories, how? This address no longer opens: https://productcoalition.com/anatomy-of-a-great-user-story-f56fb1b63e38
-- 2. This address no longer opens: https://web.archive.org/web/20211021052324/https://a16z.com/2017/02/18/12-things-about-product-market-fit/
+- 2. This address no longer opens: https://a16z.com/2017/02/18/12-things-about-product-market-fit/ [found on archive](https://web.archive.org/web/20211021052324/https://a16z.com/2017/02/18/12-things-about-product-market-fit/)
 - Asking better research questions. This address no longer opens: https://productcoalition.com/how-to-ask-better-user-research-questions-a-guide-for-startup-product-managers-dc076c4004cb
 - The Three Jobs of Product Management. This address no longer opens: https://productcoalition.com/three-jobs-of-product-management-9e006f944bc7
 - https://productcoalition.com/product-management-interviews-68541a46da2b. This address no longer opens: https://productcoalition.com/product-management-interviews-68541a46da2b
 - https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb. This address no longer opens: https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb
 - https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62. This address no longer opens: https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62
-- 5. This address now points to an unrelated site: https://web.archive.org/web/20250116202314/https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/
+- 5. This address now points to an unrelated site: https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/ [found on archive](https://web.archive.org/web/20250116202314/https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/)

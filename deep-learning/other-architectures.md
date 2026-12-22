@@ -68,4 +68,4 @@ These links and images no longer work. The original wording is kept here. A same
 - Towards Data Science: self-organizing-maps-1b7d2a84e065. This address no longer opens: https://towardsdatascience.com/self-organizing-maps-1b7d2a84e065
 - Towards Data Science: self-organizing-maps-ff5853a118d4. This address no longer opens: https://towardsdatascience.com/self-organizing-maps-ff5853a118d4
 - Step by step with examples, calculations. This address no longer opens: https://mc.ai/self-organizing-mapsom/
-- HyperNEAT. This address no longer opens: https://web.archive.org/web/20231123053452/http://eplex.cs.ucf.edu/hyperNEATpage/
+- HyperNEAT. This address no longer opens: http://eplex.cs.ucf.edu/hyperNEATpage/ [found on archive](https://web.archive.org/web/20231123053452/http://eplex.cs.ucf.edu/hyperNEATpage/)

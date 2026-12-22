@@ -40,9 +40,9 @@ The recipes meet a real model in GumGum's threat-detection work, where brand saf
 
 ## Tools
 
-After the model, the work is in the libraries. Multi label confusion matrices with sklearn are the scikit-learn side, and the [Scikit multilearn package](https://web.archive.org/web/20250620204933/http://scikit.ml/index.html), hosted at scikit.ml, is the scikit-multilearn side.
+After the model, the work is in the libraries. Multi label confusion matrices with sklearn are the scikit-learn side, and the [Scikit multilearn package](http://scikit.ml/index.html) [found on archive](https://web.archive.org/web/20250620204933/http://scikit.ml/index.html), hosted at scikit.ml, is the scikit-multilearn side.
 
-An awesome Paper that explains all of these methods in detail, also available here! [https://web.archive.org/web/20261010195455/http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.104.9401&rep=rep1&type=pdf](https://web.archive.org/web/20261010195455/http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.104.9401&rep=rep1&type=pdf)
+An awesome Paper that explains all of these methods in detail, also available here! [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.104.9401&rep=rep1&type=pdf](https://web.archive.org/web/20261010195455/http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.104.9401&rep=rep1&type=pdf)
 
 ## Deprecated links
 
@@ -50,4 +50,4 @@ An awesome Paper that explains all of these methods in detail, also available he
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- (what is?) Multilabel classification is a classification problem where multiple target labels can be assigned to each observation instead of only one like in multiclass classification. This address no longer opens: https://web.archive.org/web/20180606201401/http://mlr-org.github.io:80/mlr-tutorial/devel/html/multilabel/index.html
+- (what is?) Multilabel classification is a classification problem where multiple target labels can be assigned to each observation instead of only one like in multiclass classification. This address no longer opens: https://mlr-org.github.io/mlr-tutorial/devel/html/multilabel/index.html [found on archive](https://web.archive.org/web/20180606201401/http://mlr-org.github.io:80/mlr-tutorial/devel/html/multilabel/index.html)

@@ -54,7 +54,7 @@ After the papers, these are the guides and collections to keep open while writin
 1. Brex on [prompt engineering](https://github.com/brexhq/prompt-engineering), but goes through the history of language models which is amazing
 2. [prompt engineering examples](https://www.promptingguide.ai/), a good summary of all the techniques
 3. [Lilian-Weng on prompt engineering](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/) - this is a very thorough review of the topic. Lilian Weng treats prompt engineering, also called in-context prompting, as steering an LLM toward a desired outcome without updating its weights, an empirical science that needs heavy experimentation because its effects vary a lot between models.
-4. [Awesome Prompts on github](https://web.archive.org/web/20260128041423/https://github.com/f/awesome-chatgpt-prompts) is f/prompts.chat, formerly Awesome ChatGPT Prompts, a free and open-source place to share, discover, and collect community prompts that an organization can self-host.
+4. [Awesome Prompts on github](https://github.com/f/awesome-chatgpt-prompts) [found on archive](https://web.archive.org/web/20260128041423/https://github.com/f/awesome-chatgpt-prompts) is f/prompts.chat, formerly Awesome ChatGPT Prompts, a free and open-source place to share, discover, and collect community prompts that an organization can self-host.
 
 Two notes put these prompts to work. [Using LLMs as black box classifiers](https://cohenori.medium.com/understanding-scikit-llm-86441a5af370) (May 2023) uses the prompting on this page.
 

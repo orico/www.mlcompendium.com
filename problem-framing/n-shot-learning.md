@@ -42,5 +42,5 @@ The prompt can also turn the model into a classifier. [Using LLMs as black box c
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Zero shot, one shot, few shot (siamese is one shot). This address no longer opens: https://web.archive.org/web/20240223185630/https://blog.floydhub.com/n-shot-learning/
+- Zero shot, one shot, few shot (siamese is one shot). This address no longer opens: https://blog.floydhub.com/n-shot-learning/ [found on archive](https://web.archive.org/web/20240223185630/https://blog.floydhub.com/n-shot-learning/)
 - with siamese networks. This address no longer opens: https://towardsdatascience.com/zero-shot-intent-classification-with-siamese-networks-35900471c7fd

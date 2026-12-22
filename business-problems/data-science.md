@@ -18,13 +18,13 @@ If the credit to [Uri Weiss](https://linkedin.com/in/uriweiss) on that figure is
 
 The role only becomes a team process when someone writes down how a project moves from question to deployed model. The same notes are in [MLOps Intro](../ai-engineering/mlops/mlops-intro.md).
 
-[Microsoft on Team DS Lifecycle](https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview) is that write-up. Microsoft describes the Team Data Science Process as an agile, iterative methodology for predictive analytics and intelligent applications. It says how roles work together, pulls in practices from Microsoft and other companies, and aims at an analytics program that actually ships. The page gives a generic process that can be implemented with different tools, then a more detailed account of tasks and roles, then guidance for the Microsoft tools their own teams use.
+[Microsoft on Team DS Lifecycle](https://docs.microsoft.com/en-us/azure/architecture/data-science-process/overview) [found on archive](https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview) is that write-up. Microsoft describes the Team Data Science Process as an agile, iterative methodology for predictive analytics and intelligent applications. It says how roles work together, pulls in practices from Microsoft and other companies, and aims at an analytics program that actually ships. The page gives a generic process that can be implemented with different tools, then a more detailed account of tasks and roles, then guidance for the Microsoft tools their own teams use.
 
 <figure><img src="../.gitbook/assets/gimg-7581c564f5fb.png" alt=""><figcaption><p>The DS lifecycle, Microsoft Documentation.</p>
-<p>Credit: by <a href="https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview">The DS lifecycle, Microsoft Documentation</a>.</p>
+<p>Credit: by <a href="https://docs.microsoft.com/en-us/azure/architecture/data-science-process/overview">The DS lifecycle, Microsoft Documentation</a> <a href="https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview">found on archive</a>.</p>
 </figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (40).png" alt=""><figcaption><p>The DS lifecycle, Microsoft Documentation.</p><p>Credit: by <a href="https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview">The DS lifecycle, Microsoft Documentation</a>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (40).png" alt=""><figcaption><p>The DS lifecycle, Microsoft Documentation.</p><p>Credit: by <a href="https://docs.microsoft.com/en-us/azure/architecture/data-science-process/overview">The DS lifecycle, Microsoft Documentation</a> <a href="https://web.archive.org/web/20220905021904/https://docs.microsoft.com/en-us/Azure/architecture/data-science-process/overview">found on archive</a>.</p></figcaption></figure>
 
 Google draws the same lifecycle and then shows why the model code is the small part. [Google’s famous MLops](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) is the continuous-delivery picture, starting from a fully manual process.
 
@@ -79,7 +79,7 @@ The hiring implication of those stages is [Why data science needs generalists no
 
 ## Culture
 
-A formed team still has a culture that decides who stays. Netflix states the aspiration directly: entertain the world, thrilling audiences everywhere, on the [Netflix](https://jobs.netflix.com/culture) culture page. [Reed hastings on netflix' keeper test](https://web.archive.org/web/20230528134304/https://www.hrtechx.com/2020/11/20/netflixs-keeper-test-is-the-secret-to-a-successful-workforce/) is the keeper test as the workforce mechanism behind that page. A [response 1](https://web.archive.org/web/20230921144208/https://www.highlights.lornerubis.com/page/83/) to that test used to be linked here; the address no longer opens and is kept at the end.
+A formed team still has a culture that decides who stays. Netflix states the aspiration directly: entertain the world, thrilling audiences everywhere, on the [Netflix](https://jobs.netflix.com/culture) culture page. [Reed hastings on netflix' keeper test](https://hrtechx.com/2020/11/20/netflixs-keeper-test-is-the-secret-to-a-successful-workforce/) [found on archive](https://web.archive.org/web/20230528134304/https://www.hrtechx.com/2020/11/20/netflixs-keeper-test-is-the-secret-to-a-successful-workforce/) is the keeper test as the workforce mechanism behind that page. A [response 1](https://www.highlights.lornerubis.com/page/83/) [found on archive](https://web.archive.org/web/20230921144208/https://www.highlights.lornerubis.com/page/83/) to that test used to be linked here; the address no longer opens and is kept at the end.
 
 ## Building Data/DS teams
 
@@ -139,5 +139,5 @@ After the role, the process, the courses, and the books, the last note is how to
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Review of deep learning papers and co authorship. This address no longer opens: https://web.archive.org/web/20220425071954/https://neurovenge.antonomase.fr/
-- response 1. This address no longer opens: https://web.archive.org/web/20230921144208/https://www.highlights.lornerubis.com/page/83/
+- Review of deep learning papers and co authorship. This address no longer opens: https://neurovenge.antonomase.fr/ [found on archive](https://web.archive.org/web/20220425071954/https://neurovenge.antonomase.fr/)
+- response 1. This address no longer opens: https://www.highlights.lornerubis.com/page/83/ [found on archive](https://web.archive.org/web/20230921144208/https://www.highlights.lornerubis.com/page/83/)

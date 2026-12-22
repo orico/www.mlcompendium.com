@@ -25,6 +25,6 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - Paper: algorithmic approach to social networks. This address no longer opens: http://www.cs.carleton.edu/faculty/dlibenno/papers/thesis/thesis.pdf
-- Nicholas Christakis. This address no longer opens: https://web.archive.org/web/20150219110913/http://www.wjh.harvard.edu/soc/faculty/christakis/
-- James Fowler. This address no longer opens: https://web.archive.org/web/20210411010356/http://jhfowler.ucsd.edu/
+- Nicholas Christakis. This address no longer opens: http://www.wjh.harvard.edu/soc/faculty/christakis/ [found on archive](https://web.archive.org/web/20150219110913/http://www.wjh.harvard.edu/soc/faculty/christakis/)
+- James Fowler. This address no longer opens: http://jhfowler.ucsd.edu/ [found on archive](https://web.archive.org/web/20210411010356/http://jhfowler.ucsd.edu/)
 - well-known (science friendship as a health factor PDF). This address no longer opens: http://jhfowler.ucsd.edu/science_friendship_as_a_health_factor.pdf

@@ -8,4 +8,4 @@ The default habit is pickle, and the case against it is [Stop using pickle, use 
 
 Once pickle is off the table, PMML is an XML description of a model that other applications can read.
 
-[PMML](https://web.archive.org/web/20220519115345/https://www.kdnuggets.com/faq/pmml.html): an XML file that describes a machine learning model that is transferable between applications. The specification's [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) page, PMML 4.3 - General Structure, sets out two rules. The structure of the models is described by an XML Schema, and one or more mining models can be contained in a PMML document.
+[PMML](http://www.kdnuggets.com/faq/pmml.html) [found on archive](https://web.archive.org/web/20220519115345/https://www.kdnuggets.com/faq/pmml.html): an XML file that describes a machine learning model that is transferable between applications. The specification's [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) page, PMML 4.3 - General Structure, sets out two rules. The structure of the models is described by an XML Schema, and one or more mining models can be contained in a PMML document.

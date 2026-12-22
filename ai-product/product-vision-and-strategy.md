@@ -16,4 +16,4 @@ A strategy then has to say where the product stands in the market. [product posi
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Vision, Strategy, Roadmap. This address no longer opens: https://web.archive.org/web/20221020114254/https://blog.hubspot.com/service/product-strategy
+- Vision, Strategy, Roadmap. This address no longer opens: https://blog.hubspot.com/service/product-strategy [found on archive](https://web.archive.org/web/20221020114254/https://blog.hubspot.com/service/product-strategy)

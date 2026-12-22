@@ -95,4 +95,4 @@ The How to entry for visualizing convolutional features is kept at the end of th
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 - Towards Data Science: how-to-visualize-convolutional-features-in-40-lines-of-code-70b7d87b0030. This address no longer opens: https://towardsdatascience.com/how-to-visualize-convolutional-features-in-40-lines-of-code-70b7d87b0030
-- GLOBAL MAX pooling. This address no longer opens: https://web.archive.org/web/20230124074242/https://alexisbcook.github.io/2017/global-average-pooling-layers-for-object-localization/
+- GLOBAL MAX pooling. This address no longer opens: https://alexisbcook.github.io/2017/global-average-pooling-layers-for-object-localization/ [found on archive](https://web.archive.org/web/20230124074242/https://alexisbcook.github.io/2017/global-average-pooling-layers-for-object-localization/)

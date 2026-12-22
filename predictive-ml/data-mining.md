@@ -54,9 +54,9 @@ Once both algorithms are clear, the last question is whether they give different
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Apriori. This address no longer opens: https://web.archive.org/web/20241111025703/https://blog.knoldus.com/machinex-why-no-one-uses-apriori-algorithm-for-association-rule-learning/
-- Association rules. This address no longer opens: https://web.archive.org/web/20220814011215/https://blog.knoldus.com/machinex-two-parts-of-association-rule-learning/
-- Fp-growth. This address no longer opens: https://web.archive.org/web/20240708034616/https://blog.knoldus.com/machinex-frequent-itemset-generation-with-the-fp-growth-algorithm/
-- Fp-tree construction. This address no longer opens: https://web.archive.org/web/20241110164956/https://blog.knoldus.com/machinex-understanding-fp-tree-construction/
+- Apriori. This address no longer opens: https://blog.knoldus.com/machinex-why-no-one-uses-apriori-algorithm-for-association-rule-learning/ [found on archive](https://web.archive.org/web/20241111025703/https://blog.knoldus.com/machinex-why-no-one-uses-apriori-algorithm-for-association-rule-learning/)
+- Association rules. This address no longer opens: https://blog.knoldus.com/machinex-two-parts-of-association-rule-learning/ [found on archive](https://web.archive.org/web/20220814011215/https://blog.knoldus.com/machinex-two-parts-of-association-rule-learning/)
+- Fp-growth. This address no longer opens: https://blog.knoldus.com/machinex-frequent-itemset-generation-with-the-fp-growth-algorithm/ [found on archive](https://web.archive.org/web/20240708034616/https://blog.knoldus.com/machinex-frequent-itemset-generation-with-the-fp-growth-algorithm/)
+- Fp-tree construction. This address no longer opens: https://blog.knoldus.com/machinex-understanding-fp-tree-construction/ [found on archive](https://web.archive.org/web/20241110164956/https://blog.knoldus.com/machinex-understanding-fp-tree-construction/)
 - Coursera video. This address no longer opens: https://www.coursera.org/learn/data-patterns/lecture/ugqCs/2-5-fpgrowth-a-pattern-growth-approach
 - Python 3.0 code. This address now points to an unrelated site: http://adataanalyst.com/machine-learning/apriori-algorithm-python-3-0/

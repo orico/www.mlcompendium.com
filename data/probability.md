@@ -42,4 +42,4 @@ After the videos, the written references compare and apply the methods. Jake Van
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- This tutorial. This address no longer opens: https://web.archive.org/web/20260506052309/https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28
+- This tutorial. This address no longer opens: https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28 [found on archive](https://web.archive.org/web/20260506052309/https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28)
