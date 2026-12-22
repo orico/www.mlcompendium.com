@@ -45,7 +45,7 @@ The article is the Oregon State University paper at [http://web.engr.oregonstate
 
 ##
 
-### [Data Transformations](https://www.otexts.org/fpp/2/4)
+### [Data Transformations](https://otexts.com/fpp2/toolbox.html#sec-transformations)
 
 Before any of those methods, the raw series is often transformed. The forecasting textbook section in the heading covers the Log and Box cox transforms, the Back transform that returns forecasts to the original scale, Calendrical adjustments, and Inflation adjustment.
 
@@ -207,7 +207,7 @@ The tools all rest on one idea about features. [A great introduction into time s
 
 Those features only make sense against the patterns they are meant to capture. [Time series patterns: ](https://web.archive.org/web/20180117032938/https://www.otexts.org/fpp/2/1) (deprecated, found on archive) A trend (a,b,c) exists when there is a long-term increase or decrease in the data. A seasonal (a - big waves) pattern occurs when a time series is affected by seasonal factors such as the time of the year or the day of the week. The monthly sales induced by the change in cost at the end of the calendar year. A cycle (a) occurs when the data exhibit rises and falls that are not of a fixed period - sometimes years.
 
-[Some statistical measures](https://www.otexts.org/fpp/2/2) (mean, median, percentiles, iqr, std dev, bivariate statistics - correlation between variables)
+[Some statistical measures](https://otexts.com/fpp2/graphics.html#autocorrelation) (mean, median, percentiles, iqr, std dev, bivariate statistics - correlation between variables)
 
 Bivariate Formula: this correlation measures the extent of a linear relationship between two variables. high number = high correlation between two variable. The value of r always lies between -1 and 1 with negative values indicating a negative relationship and positive values indicating a positive relationship. Negative = decreasing, positive = increasing.
 
