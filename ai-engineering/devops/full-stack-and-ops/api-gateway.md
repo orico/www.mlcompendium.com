@@ -12,7 +12,7 @@ The term reverse proxy needs its own explanation, and Cloudflare on [what is a r
 
 With both terms in hand, the NGINX blog makes the argument for not adding a separate product. From the NGINX blog:
 
- > [One advantage of using NGINX as an API gateway](https://web.archive.org/web/20240506224101/https://www.nginx.com/blog/deploying-nginx-plus-as-an-api-gateway-part-1/) is that it can perform that role while simultaneously acting as a reverse proxy, load balancer, and web server for existing HTTP traffic. If NGINX is already part of your application delivery stack then it is generally unnecessary to deploy a separate API gateway
+ > [One advantage of using NGINX as an API gateway](https://www.nginx.com/blog/deploying-nginx-plus-as-an-api-gateway-part-1/) [found on archive](https://web.archive.org/web/20240506224101/https://www.nginx.com/blog/deploying-nginx-plus-as-an-api-gateway-part-1/) is that it can perform that role while simultaneously acting as a reverse proxy, load balancer, and web server for existing HTTP traffic. If NGINX is already part of your application delivery stack then it is generally unnecessary to deploy a separate API gateway
 
 ## Deprecated links
 
@@ -20,4 +20,4 @@ With both terms in hand, the NGINX blog makes the argument for not adding a sepa
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- what is. This address no longer opens: https://web.archive.org/web/20230326030140/https://www.javatpoint.com/introduction-to-api-gateways
+- what is. This address no longer opens: https://www.javatpoint.com/introduction-to-api-gateways [found on archive](https://web.archive.org/web/20230326030140/https://www.javatpoint.com/introduction-to-api-gateways)

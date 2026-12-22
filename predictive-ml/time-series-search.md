@@ -73,7 +73,7 @@ In production, [Golden signals](https://www.usenix.org/conference/srecon19asia/p
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 - Clustering time series, subsequences with a rolling window, the pitfall.. This address no longer opens: https://towardsdatascience.com/dont-make-this-mistake-when-clustering-time-series-data-d9403f39bbb2
-- TS anomaly algos (stl, trees, arima). This address no longer opens: https://web.archive.org/web/20190625080418/https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2
+- TS anomaly algos (stl, trees, arima). This address no longer opens: https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2 [found on archive](https://web.archive.org/web/20190625080418/https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2)
 - 3. This address no longer opens: https://towardsdatascience.com/detecting-the-fault-line-using-k-mean-clustering-and-ransac-9a74cb61bb96
 - 4. This address no longer opens: http://www.cs.tau.ac.il/~turkel/imagepapers/RANSAC4Dummies.pdf
 - here. This address no longer opens: https://towardsdatascience.com/anomaly-detection-def662294a4e

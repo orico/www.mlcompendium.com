@@ -16,7 +16,7 @@ The figure is from Susan Li's fuzzy wuzzy string matching post on medium.com.
 
 Fuzzy matching compares two strings; regex searches for a pattern, and at scale the question becomes which engine is fast enough. [Why re is slow](https://swtch.com/~rsc/regexp/regexp1.html) is "Regular Expression Matching Can Be Simple And Fast", the explanation of why backtracking engines lose. The numbers come next: [Benchmark](https://github.com/mariomka/regex-benchmark) is a simple regex benchmark of different programming languages, [comparisons](https://rust-leipzig.github.io/regex/2017/03/28/comparison-of-regex-engines/) is the Rust Leipzig Users' comparison of regex engines, [more](https://stackoverflow.com/questions/3544225/regular-expression-library-benchmarks) is the Stack Overflow question on regular expression library benchmarks beyond the browser, and [many more](https://stackoverflow.com/questions/11033190/regex-library-benchmark) asks for an up-to-date benchmark of re2, pcre with jit, and other contemporary libraries.
 
-Two practical regex notes sit beside the benchmarks. [Split on separator but keep the separator](http://programmaticallyspeaking.com/split-on-separator-but-keep-the-separator-in-python.html) is Per's Python post on splitting a file's lines while keeping the separator. [Semantic versioning](https://web.archive.org/web/20250315195009/https://regexr.com/39s32) is a pattern on RegExr, the online tool to learn, build, and test regular expressions.
+Two practical regex notes sit beside the benchmarks. [Split on separator but keep the separator](http://programmaticallyspeaking.com/split-on-separator-but-keep-the-separator-in-python.html) is Per's Python post on splitting a file's lines while keeping the separator. [Semantic versioning](https://regexr.com/39s32) [found on archive](https://web.archive.org/web/20250315195009/https://regexr.com/39s32) is a pattern on RegExr, the online tool to learn, build, and test regular expressions.
 
 When the standard engine is too slow, two libraries are the usual replacements:
 
@@ -35,4 +35,4 @@ The fuzzywuzzy post from the tools section is also linked at its older address: 
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Re2 This address no longer opens: https://web.archive.org/web/20230326120215/https://github.com/google/re2/tree/abseil/python
+- Re2 This address no longer opens: https://github.com/google/re2/tree/abseil/python [found on archive](https://web.archive.org/web/20230326120215/https://github.com/google/re2/tree/abseil/python)

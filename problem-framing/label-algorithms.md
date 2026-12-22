@@ -66,6 +66,6 @@ Back on propagation, reference 4 (plotly) was the Plotly version of the label-pr
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Sklearn. This address no longer opens: https://web.archive.org/web/20201111172047/https://scikit-learn.org/stable/modules/label_propagation.html
+- Sklearn. This address no longer opens: https://scikit-learn.org/stable/modules/label_propagation.html [found on archive](https://web.archive.org/web/20201111172047/https://scikit-learn.org/stable/modules/label_propagation.html)
 
 - 1. This address no longer opens: https://dzone.com/articles/graph-algorithms-in-neo4j-label-propagation

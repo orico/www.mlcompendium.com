@@ -30,7 +30,7 @@ Knowing the methods is not enough; they can be misread. [Paper: pitfalls to avoi
 
  <figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption><p>Pitfalls when interpreting ML models.</p></figcaption></figure>
 
-With the pitfalls in mind, the practical write-ups come next. Rated three stars (\*\*\*), [whitening a black box.](https://web.archive.org/web/20241122000337/http://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/) This is very good, includes eli5, lime, shap, many others. The code behind it is [The notebook!](https://github.com/FraPochetti/KagglePlaygrounds/blob/master/InterpretableML.ipynb) in the KagglePlaygrounds repo, and the post itself is the [Blog](https://web.archive.org/web/20241122000337/http://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/). For a whole book on the subject, [exploratory model analysis](https://web.archive.org/web/20201101014210/https://pbiecek.github.io/ema/) introduces a unified language for exploration, explanation and examination of predictive machine learning models.
+With the pitfalls in mind, the practical write-ups come next. Rated three stars (\*\*\*), [whitening a black box.](https://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/) [found on archive](https://web.archive.org/web/20241122000337/http://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/) This is very good, includes eli5, lime, shap, many others. The code behind it is [The notebook!](https://github.com/FraPochetti/KagglePlaygrounds/blob/master/InterpretableML.ipynb) in the KagglePlaygrounds repo, and the post itself is the [Blog](https://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/) [found on archive](https://web.archive.org/web/20241122000337/http://francescopochetti.com/whitening-a-black-box-how-to-interpret-a-ml-model/). For a whole book on the subject, [exploratory model analysis](https://pbiecek.github.io/ema/) [found on archive](https://web.archive.org/web/20201101014210/https://pbiecek.github.io/ema/) introduces a unified language for exploration, explanation and examination of predictive machine learning models.
 
 The libraries turn that language into code. [Alibi-explain](https://github.com/SeldonIO/alibi) - White-box and black-box ML model explanation library. Alibi is an open source Python library aimed at machine learning model inspection and interpretation. The focus of the library is to provide high-quality implementations of black-box, white-box, local and global explanation methods for classification and regression models.
 
@@ -102,8 +102,8 @@ SHAP can also point at the features that fail on new data, which is Partial Shap
 For SHAP advanced, follow these in order:
 
 1. [Official shap tutorial on their plots, you can never read this too many times.](https://shap.readthedocs.io/en/latest/example_notebooks/api_examples/plots/decision_plot.html), the decision plot page of the SHAP documentation
-2. What are shap values on kaggle - whatever you do start with this: [https://www.kaggle.com/code/dansbecker/shap-values](https://www.kaggle.com/code/dansbecker/shap-values)
-3. Shap values on kaggle #2 - continue with this: [https://www.kaggle.com/code/dansbecker/advanced-uses-of-shap-values](https://www.kaggle.com/code/dansbecker/advanced-uses-of-shap-values)
+2. What are shap values on kaggle - whatever you do start with this: [https://www.kaggle.com/dansbecker/shap-values](https://www.kaggle.com/code/dansbecker/shap-values)
+3. Shap values on kaggle #2 - continue with this: [https://www.kaggle.com/dansbecker/advanced-uses-of-shap-values](https://www.kaggle.com/code/dansbecker/advanced-uses-of-shap-values)
 4. How to calculate Shap values per class based on this graph
 
  <figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption><p>SHAP values per class.</p></figcaption></figure>
@@ -119,10 +119,10 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - Alibi. This address no longer opens: https://docs.seldon.io/projects/alibi
-- Official shap tutorial on their plots, you can never read this too many times.. This address no longer opens: https://web.archive.org/web/20230209085204/https://slundberg.github.io/shap/notebooks/plots/decision_plot.html
+- Official shap tutorial on their plots, you can never read this too many times.. This address no longer opens: https://slundberg.github.io/shap/notebooks/plots/decision_plot.html [found on archive](https://web.archive.org/web/20230209085204/https://slundberg.github.io/shap/notebooks/plots/decision_plot.html)
 - Intro to shapely and shap. This address no longer opens: https://towardsdatascience.com/a-new-perspective-on-shapley-values-an-intro-to-shapley-and-shap-6f1c70161e8d?
 - Part V: Explain Any Models with the SHAP Values — Use the KernelExplainer. This address no longer opens: https://towardsdatascience.com/explain-any-models-with-the-shap-values-use-the-kernelexplainer-79de9464897a
 - Medium Intro to lime and shap. This address no longer opens: https://towardsdatascience.com/explain-nlp-models-with-lime-shap-5c5a9f84d59b
 - * In depth SHAP. This address no longer opens: https://towardsdatascience.com/introducing-shap-decision-plots-52ed3b4a1cba
 - Which Of Your Features Are Overfitting? by Samuele Mazzanti - "Discover “ParShap”: an advanced method to detect which columns make your model underperform on new data" implemented in pingouin-stats. (Medium link). This address no longer opens: https://towardsdatascience.com/which-of-your-features-are-overfitting-c46d0762e769
-- a tutorial by Hima Lakkaraju (tutorial VIDEO. This address no longer opens: https://web.archive.org/web/20210520074103/https://www.chilconference.org/tutorial_T04.html
+- a tutorial by Hima Lakkaraju (tutorial VIDEO. This address no longer opens: https://www.chilconference.org/tutorial_T04.html [found on archive](https://web.archive.org/web/20210520074103/https://www.chilconference.org/tutorial_T04.html)

@@ -71,7 +71,7 @@ The reading here is automated feature engineering on medium by will koehrsen: [h
 
 ## PYCARET
 
-After the systems and the separate search tools, PyCaret wraps the whole path in a few calls. [1. What is? by vidhaya](https://www.analyticsvidhya.com/blog/2020/05/pycaret-machine-learning-model-seconds/) is the Analytics Vidhya post on using PyCaret to build a model in seconds when running low on time. [PyCaret](https://web.archive.org/web/20261219100342/http://pycaret.org/) is an open-source, machine learning library in Python that helps you from data preparation to model deployment. It is easy to use and you can do almost every data science project task with just one line of code.
+After the systems and the separate search tools, PyCaret wraps the whole path in a few calls. [1. What is? by vidhaya](https://www.analyticsvidhya.com/blog/2020/05/pycaret-machine-learning-model-seconds/) is the Analytics Vidhya post on using PyCaret to build a model in seconds when running low on time. [PyCaret](https://pycaret.org/) [found on archive](https://web.archive.org/web/20261219100342/http://pycaret.org/) is an open-source, machine learning library in Python that helps you from data preparation to model deployment. It is easy to use and you can do almost every data science project task with just one line of code.
 
 ## Deprecated links
 
@@ -79,9 +79,9 @@ After the systems and the separate search tools, PyCaret wraps the whole path in
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Auto-sklearn. This address no longer opens: https://web.archive.org/web/20190330075550/https://automl.github.io/auto-sklearn/stable/
-- H2O AutoML. This address no longer opens: https://web.archive.org/web/20261212082802/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html
-- H2O machine learning and data analytics platform. This address no longer opens: https://web.archive.org/web/20261103183818/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html
+- Auto-sklearn. This address no longer opens: http://automl.github.io/auto-sklearn/stable/ [found on archive](https://web.archive.org/web/20190330075550/https://automl.github.io/auto-sklearn/stable/)
+- H2O AutoML. This address no longer opens: http://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html [found on archive](https://web.archive.org/web/20261212082802/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html)
+- H2O machine learning and data analytics platform. This address no longer opens: http://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html [found on archive](https://web.archive.org/web/20261103183818/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html)
 - 2 (MLJar TDS). This address no longer opens: https://towardsdatascience.com/automating-eda-machine-learning-6ddb76c1eb4d
-- BOHB: Bayesian Optimization combined with HyperBand. This address no longer opens: https://web.archive.org/web/20260719124041/https://www.automl.org/automl/bohb/
-- RoBO – Robust Bayesian Optimization framework. This address no longer opens: https://web.archive.org/web/20260413055820/https://www.automl.org/automl/robo/
+- BOHB: Bayesian Optimization combined with HyperBand. This address no longer opens: https://www.automl.org/automl/bohb/ [found on archive](https://web.archive.org/web/20260719124041/https://www.automl.org/automl/bohb/)
+- RoBO – Robust Bayesian Optimization framework. This address no longer opens: http://www.automl.org/automl/robo/ [found on archive](https://web.archive.org/web/20260413055820/https://www.automl.org/automl/robo/)

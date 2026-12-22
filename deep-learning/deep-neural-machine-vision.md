@@ -36,7 +36,7 @@ The two-stage line is the R-CNN family, and its code comes in order. [R-CNN: Reg
 
 The papers behind that code, in order, are [Rich feature hierarchies for accurate object detection and semantic segmentation](https://arxiv.org/abs/1311.2524), [Spatial Pyramid Pooling in Deep Convolutional Networks for Visual Recognition](https://arxiv.org/abs/1406.4729), [Fast R-CNN](https://arxiv.org/abs/1504.08083), [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497), and [Mask R-CNN](https://arxiv.org/abs/1703.06870).
 
-To read that history as one story, [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://web.archive.org/web/20200920051920/https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4), 2017, walks from R-CNN to Mask R-CNN. Lil'Log covers the same ground in [Object Detection for Dummies Part 3: R-CNN Family](https://lilianweng.github.io/lil-log/2017/12/31/object-recognition-for-dummies-part-3.html) and then [Object Detection Part 4: Fast Detection Models](https://lilianweng.github.io/lil-log/2018/12/27/object-detection-part-4.html). For data to practice on, [Ikea ASM](https://ikeaasm.github.io/) is the IKEA Assembly Dataset.
+To read that history as one story, [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4) [found on archive](https://web.archive.org/web/20200920051920/https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4), 2017, walks from R-CNN to Mask R-CNN. Lil'Log covers the same ground in [Object Detection for Dummies Part 3: R-CNN Family](https://lilianweng.github.io/lil-log/2017/12/31/object-recognition-for-dummies-part-3.html) and then [Object Detection Part 4: Fast Detection Models](https://lilianweng.github.io/lil-log/2018/12/27/object-detection-part-4.html). For data to practice on, [Ikea ASM](https://ikeaasm.github.io/) is the IKEA Assembly Dataset.
 
 ## RECOGNITION
 
@@ -56,5 +56,5 @@ The same notes are in [CONVOLUTIONAL NEURAL NET](convolutional-nets.md#convoluti
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Segment anything by Meta. This address no longer opens: https://web.archive.org/web/20251026232946/https://segment-anything.com/demo
-- FastAI image segmentation. This address no longer opens: https://web.archive.org/web/20200430185251/https://gilberttanner.com/blog/fastai-image-segmentation
+- Segment anything by Meta. This address no longer opens: https://segment-anything.com/demo [found on archive](https://web.archive.org/web/20251026232946/https://segment-anything.com/demo)
+- FastAI image segmentation. This address no longer opens: https://gilberttanner.com/blog/fastai-image-segmentation [found on archive](https://web.archive.org/web/20200430185251/https://gilberttanner.com/blog/fastai-image-segmentation)

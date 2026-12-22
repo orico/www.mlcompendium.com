@@ -64,6 +64,6 @@ The step to retrieval is Understanding Term based retrieval - TFIDF Bm25. [under
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Fast text multilingual This address no longer opens: https://web.archive.org/web/20181230154133/https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md
+- Fast text multilingual This address no longer opens: https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md [found on archive](https://web.archive.org/web/20181230154133/https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md)
 - Multiply by TFIDF This address no longer opens: https://towardsdatascience.com/supercharging-word-vectors-be80ee5513d
 - Applying deep nlp methods without big data, i.e., sparseness This address no longer opens: https://towardsdatascience.com/lessons-learned-from-applying-deep-learning-for-nlp-without-big-data-d470db4f27bf?_branch_match_id=584170448791192656

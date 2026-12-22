@@ -27,4 +27,4 @@ See also [Breast Augmentation Using Gen-AI](https://cohenori.medium.com/breast-a
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- xgboost (extreme gradient boosting tree). This address no longer opens: https://web.archive.org/web/20180718020100/http://xgboost.readthedocs.io:80/en/latest/model.html
+- xgboost (extreme gradient boosting tree). This address no longer opens: http://xgboost.readthedocs.io/en/latest/model.html [found on archive](https://web.archive.org/web/20180718020100/http://xgboost.readthedocs.io:80/en/latest/model.html)

@@ -22,7 +22,7 @@ MixMatch is the next step after UDA. [MixMatch](https://arxiv.org/abs/1905.02249
 
 ReMixMatch - [paper](https://arxiv.org/pdf/1911.09785) is really good. “We improve the recently-proposed “MixMatch” semi-supervised learning algorithm by introducing two new techniques: distribution alignment and augmentation anchoring”
 
-[FixMatch](https://web.archive.org/web/20240223042517/https://amitness.com/2020/03/fixmatch-semi-supervised/) - FixMatch is a recent semi-supervised approach by Sohn et al. from Google Brain that improved the state of the art in semi-supervised learning(SSL). It is a simpler combination of previous methods such as UDA and ReMixMatch. The figure below shows it.
+[FixMatch](https://amitness.com/2020/03/fixmatch-semi-supervised/) [found on archive](https://web.archive.org/web/20240223042517/https://amitness.com/2020/03/fixmatch-semi-supervised/) - FixMatch is a recent semi-supervised approach by Sohn et al. from Google Brain that improved the state of the art in semi-supervised learning(SSL). It is a simpler combination of previous methods such as UDA and ReMixMatch. The figure below shows it.
 
 <figure><img src="../.gitbook/assets/gimg-8fa10d719d15.png" alt=""><figcaption><p>FixMatch semi-supervised learning.</p><p><em>Image via</em> <a href="https://amitness.com/">Amit Chaudhary</a> <em>wrong credit?</em> <a href="mailto:ori@oricohen.com"><em>let me know</em></a></p><p>Credit: <a href="https://lh6.googleusercontent.com/9gNryK4qk-1VHSlpbSFThr0rTnKe6EDiwSDxqDaW4EEx-rIm9LGqs5uGFYHfMsQtJWd9Ls_NAnap_wHHAe_qOBGcZgMJ7ruGkuxv2nIY8AP1mq82PgDxtgmsVO59G_rDOnoNvUDk">copied from the original hosted image</a>.</p></figcaption></figure>
 
@@ -40,7 +40,7 @@ The student-teacher idea then closes the loop back to tri-training: [Teacher stu
 
 <figure><img src="../.gitbook/assets/gimg-ebd316fe87ec.png" alt=""><figcaption><p>Image by the late Dr. Hui Li, @ SAS. wrong credit? let me know</p><p>Credit: <a href="https://lh6.googleusercontent.com/J648WfIzGrbgjfSCK4S4lkCFbPWrSq6vwN1KERJ-yk5E21Jl3ZIeX7V98LS6rNIuY1Yc631oKIX-8H-dUyoqBHSoQEerZG_KnKpwKWbhk5IHK3G0nTpCZ4ddGYGP-beBydYVOkKx">copied from the original hosted image</a>.</p></figcaption></figure>
 
-The last paper states the setting of the whole page: in many practical data mining applications such as web page classification, unlabeled training examples are readily available but labeled ones are fairly expensive to obtain, which is why semi-supervised algorithms such as co-training exist. The paper is [https://web.archive.org/web/20230414101631/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.487.2431&rep=rep1&type=pdf](https://web.archive.org/web/20230414101631/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.487.2431&rep=rep1&type=pdf).
+The last paper states the setting of the whole page: in many practical data mining applications such as web page classification, unlabeled training examples are readily available but labeled ones are fairly expensive to obtain, which is why semi-supervised algorithms such as co-training exist. The paper is [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.487.2431&rep=rep1&type=pdf](https://web.archive.org/web/20230414101631/https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.487.2431&rep=rep1&type=pdf).
 
 ## Deprecated links
 

@@ -7,7 +7,7 @@ The same notes are in [Distribution Transformation](distribution-transformation.
 
 Naming a shape starts with what a distribution is: (What are?) probabilities in a distribution always add up to 1. MachineLearningMastery's "A Gentle Introduction to Statistical Data Distributions" gives [More distribution explanations](https://machinelearningmastery.com/statistical-data-distributions/) for readers who want the definitions in prose before the pictures.
 
-The fastest overview is a crib sheet. A very good explanation (Cloudera crib sheet) is the Cloudera Blog post on common probability distributions, the data scientist's crib sheet: [https://web.archive.org/web/20190708150248/https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/](https://web.archive.org/web/20190708150248/https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/)
+The fastest overview is a crib sheet. A very good explanation (Cloudera crib sheet) is the Cloudera Blog post on common probability distributions, the data scientist's crib sheet: [https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/](https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/) [found on archive](https://web.archive.org/web/20190708150248/https://blog.cloudera.com/blog/2015/12/common-probability-distributions-the-data-scientists-crib-sheet/)
 
 <figure><img src="../.gitbook/assets/gimg-1b1a1d76129b.png" alt=""><figcaption><p>Common probability distributions crib sheet.</p></figcaption></figure>
 
@@ -66,6 +66,6 @@ Distances between distributions can also drive learning, not only monitoring. [B
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- “ if you collect data and it is not normal, “you need to collect more data”. This address no longer opens: https://web.archive.org/web/20221201000526/https://www.isixsigma.com/topic/normal-distributions-why-does-it-matter/
+- “ if you collect data and it is not normal, “you need to collect more data”. This address no longer opens: https://www.isixsigma.com/topic/normal-distributions-why-does-it-matter/ [found on archive](https://web.archive.org/web/20221201000526/https://www.isixsigma.com/topic/normal-distributions-why-does-it-matter/)
 - Using train / test trick. This address no longer opens: https://towardsdatascience.com/how-dis-similar-are-my-train-and-test-data-56af3923de9b
 - Earth movers. This address no longer opens: https://towardsdatascience.com/earth-movers-distance-68fff0363ef2
