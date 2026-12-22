@@ -89,12 +89,12 @@ The conclusions answer the fifth myth directly: experts are the same as a crowd,
 
 Text is not the only thing a crowd labels; images need their own tooling. The same notes are in [Deep Neural Machine Vision](../deep-learning/deep-neural-machine-vision.md).
 
-For vision, the tool to look at is [CVAT](https://venturebeat.com/2019/03/05/intel-open-sources-cvat-a-toolkit-for-data-labeling/) [found on archive](https://web.archive.org/web/20220723091327/https://venturebeat.com/2019/03/05/intel-open-sources-cvat-a-toolkit-for-data-labeling/).
+For vision, the tool to look at is [CVAT](https://venturebeat.com/business/intel-open-sources-cvat-a-toolkit-for-data-labeling).
 
 The full addresses for the crowd-sourcing and weak-supervision sources used on this page are:
 
 - Snorkel metal, from the weak-supervision tools below: [https://jdunnmon.github.io/metal_deem.pdf](https://jdunnmon.github.io/metal_deem.pdf)
-- Mturk alternatives, Lauren Bennett's list of the best MTurk alternatives, some of which pay more: [https://moneypantry.com/amazon-mechanical-turk-crowdsourcing-alternatives/](https://moneypantry.com/amazon-mechanical-turk-crowdsourcing-alternatives/) [found on archive](https://web.archive.org/web/20220117102310/https://moneypantry.com/amazon-mechanical-turk-crowdsourcing-alternatives/)
+- Mturk alternatives, Lauren Bennett's list of the best MTurk alternatives, some of which pay more: [https://moneypantry.com/amazon-mechanical-turk-crowdsourcing-alternatives/](https://moneypantry.com/amazon-mechanical-turk-crowdsourcing-alternatives/)
 - Jobby, now a site for job opportunities, career advice, and hiring tips: [https://www.jobboy.com/](https://www.jobboy.com/)
 - Shorttask, which connects online job seekers with task providers: [http://www.shorttask.com/](http://www.shorttask.com/)
 - Samasource, now Sama, a team of experts delivering data solutions: [https://www.samasource.org/team](https://www.sama.com/our-team)

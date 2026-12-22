@@ -52,4 +52,4 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - Visualize decision trees. This address no longer opens: https://towardsdatascience.com/interactive-visualization-of-decision-trees-with-jupyter-widgets-ca15dd312084
-- A comparison between random forest and extra trees. This address no longer opens: https://www.thekerneltrip.com/statistics/random-forest-vs-extra-tree/ [found on archive](https://web.archive.org/web/20250210093217/https://www.thekerneltrip.com/statistics/random-forest-vs-extra-tree/)
+- A comparison between random forest and extra trees. This address no longer opens: https://web.archive.org/web/20250210093217/https://www.thekerneltrip.com/statistics/random-forest-vs-extra-tree/ (deprecated, found on archive)

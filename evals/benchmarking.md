@@ -38,7 +38,7 @@ Past the libraries, the machine decides the rest, and the first choice is GPU ve
 
 ### Cloud providers
 
-Renting the hardware brings its own comparison, the hardware benchmarks across cloud providers from the gensim series. [Part 1](https://rare-technologies.com/machine-learning-hardware-benchmarks/) [found on archive](https://web.archive.org/web/20250119194505/https://rare-technologies.com/machine-learning-hardware-benchmarks/) and [part 2 y gensim](https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) [found on archive](https://web.archive.org/web/20241214064903/https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) were that series; both addresses now open PII Tools, a product for analyzing personal data and sensitive information at scale, not the benchmarks.
+Renting the hardware brings its own comparison, the hardware benchmarks across cloud providers from the gensim series. [Part 1](https://web.archive.org/web/20250119194505/https://rare-technologies.com/machine-learning-hardware-benchmarks/) (deprecated, found on archive) and [part 2 y gensim](https://web.archive.org/web/20241214064903/https://rare-technologies.com/machine-learning-benchmarks-hardware-providers-gpu-part-2/) (deprecated, found on archive) were that series; both addresses now open PII Tools, a product for analyzing personal data and sensitive information at scale, not the benchmarks.
 
 ### Platforms
 

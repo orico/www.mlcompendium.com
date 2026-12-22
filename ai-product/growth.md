@@ -25,5 +25,5 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - What is Product Led Growth (Unusual Venture Capital) - an excellent series that explains PLG. This address no longer opens: https://www.field-guide.unusual.vc/chapters-enterprise/the-modern-go-to-market
-- blog post. This address no longer opens: https://www.productled.org/foundations/what-is-product-led-growth#Chap4 [found on archive](https://web.archive.org/web/20260513151848/https://www.productled.org/foundations/what-is-product-led-growth)
+- blog post. This address no longer opens: https://web.archive.org/web/20260513151848/https://www.productled.org/foundations/what-is-product-led-growth (deprecated, found on archive)
 - GrowthAI - "a turn key solution to customer lifecycle", they promise a lot of things that I cant validate. This address no longer opens: https://www.growthai.co/ [found on archive](https://web.archive.org/web/20250905160948/https://growthai.co/)

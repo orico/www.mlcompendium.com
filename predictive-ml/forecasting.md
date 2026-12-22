@@ -77,7 +77,7 @@ Splitting asks whether a model generalizes forward in time; a rolling window ask
 
 “compute parameter estimates over a rolling window of a fixed size through the sample. If the parameters are truly constant over the entire sample, then the estimates over the rolling windows should not be too different. If the parameters change at some point during the sample, then the rolling estimates should capture this instability”
 
-### [Moving average window](https://www.otexts.org/fpp/6/2) [found on archive](https://web.archive.org/web/20220616145155/https://www.otexts.org/fpp/6/2)
+### [Moving average window](https://web.archive.org/web/20220616145155/https://www.otexts.org/fpp/6/2) (deprecated, found on archive)
 
 A window can also smooth the series itself. The moving average is used to estimate the trend cycle. The window size is a choice, 3-5-7-9? If its too large its going to flatten the curve, too low its going to be similar to the actual curve. There is also the two tier moving average, first 4 then 2 on the resulted moving average.
 
@@ -119,7 +119,7 @@ Auto ARIMA also scales to many series: Michael Keith's Multiple Series? Forecast
 
 Predicting actual Values of time series using observations is a different angle: [Using kalman filters](https://www.youtube.com/watch?v=CaCcOwJPytQ) - explains the concept etc, 1 out of 55 videos.
 
-### [Forecasting methods](https://www.otexts.org/fpp/2/3) [found on archive](https://web.archive.org/web/20220526090227/https://www.otexts.org/fpp/2/3)
+### [Forecasting methods](https://web.archive.org/web/20220526090227/https://www.otexts.org/fpp/2/3) (deprecated, found on archive)
 
 Before reaching for ARIMA, the textbook sets simple benchmarks that any model must beat:
 
@@ -128,7 +128,7 @@ Before reaching for ARIMA, the textbook sets simple benchmarks that any model mu
 - Seasonal Naive: forecast to be equal to the last observed value from the same season of the year
 - Drift: A variation on the naïve method is to allow the forecasts to increase or decrease over time, the drift is set to be the average change seen in the historical data.
 
-### [Evaluate forecast accuracy](https://www.otexts.org/fpp/2/5) [found on archive](https://web.archive.org/web/20220517094902/https://www.otexts.org/fpp/2/5/)
+### [Evaluate forecast accuracy](https://web.archive.org/web/20220517094902/https://www.otexts.org/fpp/2/5/) (deprecated, found on archive)
 
 A benchmark only matters once there is a way to score it. The figure summarizes the accuracy measures from the textbook section in the heading.
 
@@ -205,7 +205,7 @@ The tools all rest on one idea about features. [A great introduction into time s
 
 <figure><img src="../.gitbook/assets/gimg-fef67e8b36ca.png" alt=""><figcaption><p>Figure.</p><p>Credit: <a href="https://lh6.googleusercontent.com/hUyX6IBOvCb8hrjHVG8edxDWmnHLwe6J2hf-_cGXhpSuhWAGPg7ahENwlXftItTY6kn1rw4GZxeGBwqJRa51XAQxTu4zZD_p_S93yCZvaXlU6QJJPV8jJHdq8HVVX88sOE95QBo_">copied from the original hosted image</a>.</p></figcaption></figure>
 
-Those features only make sense against the patterns they are meant to capture. [Time series patterns: ](https://www.otexts.org/fpp/2/1) A trend (a,b,c) exists when there is a long-term increase or decrease in the data. A seasonal (a - big waves) pattern occurs when a time series is affected by seasonal factors such as the time of the year or the day of the week. The monthly sales induced by the change in cost at the end of the calendar year. A cycle (a) occurs when the data exhibit rises and falls that are not of a fixed period - sometimes years.
+Those features only make sense against the patterns they are meant to capture. [Time series patterns: ](https://web.archive.org/web/20180117032938/https://www.otexts.org/fpp/2/1) (deprecated, found on archive) A trend (a,b,c) exists when there is a long-term increase or decrease in the data. A seasonal (a - big waves) pattern occurs when a time series is affected by seasonal factors such as the time of the year or the day of the week. The monthly sales induced by the change in cost at the end of the calendar year. A cycle (a) occurs when the data exhibit rises and falls that are not of a fixed period - sometimes years.
 
 [Some statistical measures](https://www.otexts.org/fpp/2/2) (mean, median, percentiles, iqr, std dev, bivariate statistics - correlation between variables)
 

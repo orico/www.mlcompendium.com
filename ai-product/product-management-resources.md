@@ -10,7 +10,7 @@ A new product manager first needs to know what the job is and what good looks li
 
 [A living list of product management resources](https://artplusmarketing.com/a-living-list-of-product-management-resources-c5dddbff8b12) was the running list to start from; that address now returns the HackerNoon AI Image Gallery instead of the list, so treat it as a pointer to look for rather than a page to read.
 
-[Good Product Manager/Bad Product Manager](https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) [found on archive](https://web.archive.org/web/20230330125417/https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
+[Good Product Manager/Bad Product Manager](https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
 
 Next to that old playbook sits a founder's counterweight: [Do Things that Don't Scale](http://paulgraham.com/ds.html) is Paul Graham's essay of that title.
 
@@ -154,4 +154,4 @@ These links and images no longer work. The original wording is kept here. A same
 - https://productcoalition.com/product-management-interviews-68541a46da2b. This address no longer opens: https://productcoalition.com/product-management-interviews-68541a46da2b
 - https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb. This address no longer opens: https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb
 - https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62. This address no longer opens: https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62
-- 5. This address now points to an unrelated site: https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/ [found on archive](https://web.archive.org/web/20250116202314/https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/)
+- 5. This address now points to an unrelated site: https://web.archive.org/web/20250116202314/https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/ (deprecated, found on archive)
