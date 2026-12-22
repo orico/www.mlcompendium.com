@@ -16,7 +16,7 @@ The same notes are in [Unbalanced labels](../problem-framing/label-algorithms.md
 
 The reason it is here: this article has a very nice trick in adding a reward component to the loss function in order to mitigate for unbalanced class label problem, instead of the usual balancing.
 
-For a full course, David Silver — [Home Page](https://www.davidsilver.uk/teaching/) is his Teaching page, and the Google DeepMind recordings of his RL Course are the lectures in order:
+For a full course, David Silver — [Home Page](https://davidstarsilver.wordpress.com/teaching/) is his Teaching page, and the Google DeepMind recordings of his RL Course are the lectures in order:
 
 1. [1](https://www.youtube.com/watch?v=2pWv7GOvuf0): Introduction to Reinforcement Learning
 2. [2](https://www.youtube.com/watch?v=lfHX2hHRMVQ): Markov Decision Process
@@ -41,7 +41,7 @@ With the lectures behind you, Q-learning is the first algorithm to sketch. The p
 
 ### Deep Learning
 
-From Q-learning, the next step is RL combined with deep learning, deep Q-learning first. [A review paper about RL in DL](https://arxiv.org/pdf/1701.07274.pdf) is Deep Reinforcement Learning: An Overview on arXiv. [deep Q-learning](https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/) is Ankit Choudhary's An Introduction To Deep Reinforcement Learning, which builds a deep Q-learning model in Python using keras and gym. The Pytorch tutorials then give runnable versions: [DQN](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html) is the Reinforcement Learning (DQN) Tutorial, [PPO](https://pytorch.org/tutorials/intermediate/reinforcement_ppo.html) is Reinforcement Learning (PPO) with TorchRL, and the [Mario example](https://pytorch.org/tutorials/intermediate/mario_rl_tutorial.html) trains a Mario-playing RL agent.
+From Q-learning, the next step is RL combined with deep learning, deep Q-learning first. [A review paper about RL in DL](https://arxiv.org/pdf/1701.07274) is Deep Reinforcement Learning: An Overview on arXiv. [deep Q-learning](https://www.analyticsvidhya.com/blog/2019/04/introduction-deep-q-learning-python/) is Ankit Choudhary's An Introduction To Deep Reinforcement Learning, which builds a deep Q-learning model in Python using keras and gym. The Pytorch tutorials then give runnable versions: [DQN](https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html) is the Reinforcement Learning (DQN) Tutorial, [PPO](https://docs.pytorch.org/tutorials/intermediate/reinforcement_ppo.html) is Reinforcement Learning (PPO) with TorchRL, and the [Mario example](https://docs.pytorch.org/tutorials/intermediate/mario_rl_tutorial.html) trains a Mario-playing RL agent.
 
 ## RLHF
 

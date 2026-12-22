@@ -10,7 +10,7 @@ Everything later on the page rests on one unit and one rule for correcting it, s
 
 ## DNN
 
-Once one unit and its gradient are clear, the next step is stacking them into general deep nets, and from there into autoencoders, DBNs, transfer learning, CNNs, and RNNs. Two guides give the overview first. [Deep learning notes from Andrew NG’s course.](https://www.slideshare.net/TessFerrandez/notes-from-coursera-deep-learning-courses-by-andrew-ng) are notes from the excellent Coursera specialization by Andrew Ng, downloadable as a PDF or PPTX. Jay Alammar on NN comes in two parts: [Part 1](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/) is his visual and interactive guide to the basics of neural networks, written from a software engineer's point of view, and [Part 2](http://jalammar.github.io/feedforward-neural-networks-visual-interactive/) takes another example to explore the basic mathematical ideas involved in prediction with neural networks. NN in general had five introduction tutorials, whose source is kept at the end of the page. For a look at where these nets end up, the [Segmentation examples](https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html) page is a redirection page to semantic segmentation over the years.
+Once one unit and its gradient are clear, the next step is stacking them into general deep nets, and from there into autoencoders, DBNs, transfer learning, CNNs, and RNNs. Two guides give the overview first. [Deep learning notes from Andrew NG’s course.](https://www.slideshare.net/slideshow/notes-from-coursera-deep-learning-courses-by-andrew-ng/89650600) are notes from the excellent Coursera specialization by Andrew Ng, downloadable as a PDF or PPTX. Jay Alammar on NN comes in two parts: [Part 1](http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/) is his visual and interactive guide to the basics of neural networks, written from a software engineer's point of view, and [Part 2](http://jalammar.github.io/feedforward-neural-networks-visual-interactive/) takes another example to explore the basic mathematical ideas involved in prediction with neural networks. NN in general had five introduction tutorials, whose source is kept at the end of the page. For a look at where these nets end up, the [Segmentation examples](https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html) page is a redirection page to semantic segmentation over the years.
 
 The first stacked net is the MLP: fully connected, input, hidden layers, output. Gradient on the backprop takes a lot of time to calculate. Has vanishing gradient problem, because of multiplications when it reaches the first layers the loss correction is very small (0.1*0.1*0.1 = 0.001), therefore the early layers train slower than the last ones, and the early ones capture the basics structures so they are the more important ones.
 
@@ -76,7 +76,7 @@ EXAMPLES of Using NN on images: [Deep image prior / denoiser/ high res/ remove a
 
 Every architecture above passes its sums through a nonlinearity, and the choice of that function changes what the net can learn and how well the gradient survives. The same notes are in [Softmax](../data/information-theory.md#softmax) and [Temperature](../responsible-ai/calibration.md#temperature).
 
-The first source is [a bunch of observations, seems like a personal list](http://sentiment-mining.blogspot.co.il/2015/08/the-difference-of-activation-function.html), a sentiment-mining blog post on the difference of activation function in neural network. Its rules of thumb:
+The first source is [a bunch of observations, seems like a personal list](http://sentiment-mining.blogspot.com/2015/08/the-difference-of-activation-function.html), a sentiment-mining blog post on the difference of activation function in neural network. Its rules of thumb:
 
  1. Output layer - linear for regression, softmax for classification
  2. Hidden layers - hyperbolic tangent for shallow networks (less than 3 hidden layers), and ReLU for deep networks
@@ -118,7 +118,7 @@ The loss itself can be bent to the problem. [Cross entropy formula with soft lab
 
 ## GRADIENT DESCENT
 
-A loss only helps if something walks it downhill, and that walk is gradient descent. ([What are](http://machinelearningmastery.com/gentle-introduction-mini-batch-gradient-descent-configure-batch-size/)?) batch, stochastic, and mini-batch gradient descent are and the benefits and limitations of each method. [What is gradient descent, how to use it, local minima okay to use, compared to global. Saddle points, learning rate strategies and research points](https://blog.paperspace.com/intro-to-optimization-in-deep-learning-gradient-descent/) is the Paperspace (now DigitalOcean) in-depth explanation of gradient descent and how to avoid the problems of local minima and saddle points.
+A loss only helps if something walks it downhill, and that walk is gradient descent. ([What are](http://machinelearningmastery.com/gentle-introduction-mini-batch-gradient-descent-configure-batch-size/)?) batch, stochastic, and mini-batch gradient descent are and the benefits and limitations of each method. [What is gradient descent, how to use it, local minima okay to use, compared to global. Saddle points, learning rate strategies and research points](https://www.digitalocean.com/community/tutorials/intro-to-optimization-in-deep-learning-gradient-descent) is the Paperspace (now DigitalOcean) in-depth explanation of gradient descent and how to avoid the problems of local minima and saddle points.
 
 The idea in three steps: gradient descent is an optimization algorithm often used for finding the weights or coefficients of machine learning algorithms, such as artificial neural networks and logistic regression. The model makes predictions on training data, then use the error on the predictions to update the model to reduce the error. The goal of the algorithm is to find model parameters (e.g. coefficients or weights) that minimize the error of the model on the training dataset. It does this by making changes to the model that move it along a gradient or slope of errors down toward a minimum error value. This gives the algorithm its name of “gradient descent.”
 
@@ -222,7 +222,7 @@ The comparison's result: adaptive learning rate methods demonstrate better perfo
 <figure><img src="../.gitbook/assets/gimg-1de1732fb21f.png" alt=""><figcaption><p>LEARNING RATE REDUCTION</p><p>Credit: <a href="https://lh3.googleusercontent.com/rYknk8vLbQKYuLSKeItX59a6rdi84U5QaeNJoardmv_jLgXqIMHj1BGbZsMh4l0Pli-mKYg29dNGDMKHS341t94fUScWELjPsIXWy7i1-_zXiCOSR1J46gMODzPQrrX4x64P1ato">copied from the original hosted image</a>.</p></figcaption></figure>
 
 
-Two papers back this up. The [Recommended paper](https://arxiv.org/pdf/1206.5533v2.pdf): practical recommendation for gradient based DNN, a practical guide with recommendations for the most commonly used hyper-parameters, the bells and whistles of deep learning training. Another great comparison - [pdf paper](https://arxiv.org/abs/1609.04747) and webpage link - is "An overview of gradient descent optimization algorithms"; the webpage version is kept at the end of the page. Its conclusions:
+Two papers back this up. The [Recommended paper](https://arxiv.org/pdf/1206.5533v2): practical recommendation for gradient based DNN, a practical guide with recommendations for the most commonly used hyper-parameters, the bells and whistles of deep learning training. Another great comparison - [pdf paper](https://arxiv.org/abs/1609.04747) and webpage link - is "An overview of gradient descent optimization algorithms"; the webpage version is kept at the end of the page. Its conclusions:
 
 - if your input data is sparse, then you likely achieve the best results using one of the adaptive learning-rate methods.
 - An additional benefit is that you will not need to tune the learning rate but will likely achieve the best results with the default value.
@@ -312,7 +312,7 @@ More about Batch/layer/instance/group norm are different methods for normalizing
 - Group does it for group of channels
 - <figure><img src="../.gitbook/assets/gimg-b162b0da7c49.png" alt=""><figcaption><p>BATCH NORMALIZATION</p><p>Credit: <a href="https://lh3.googleusercontent.com/P3AL20iV863GBbN_D07g1PBh2T3nEVrR0CYd_MXi5Gecozo-dc4CzbPemj5Bbyl4SbiZXtu-k8Q4hBXyh6c8SC8jOu4fU9B2G1vi0UT5nyGjDGAxURHqyre9NNmCnm5SVZpuHskF">copied from the original hosted image</a>.</p></figcaption></figure>
 
-A two-part mlexplained series closes the section. Part 1, the intuitive explanation to batch normalization, used to sit here and is kept at the end of the page. Part2: [batch/layer/weight normalization](http://mlexplained.com/2018/01/13/weight-normalization-and-layer-normalization-explained-normalization-in-deep-learning-part-2/) - This is a good resource for advantages for every layer: Layer, per feature in a batch, and weight - divided by the norm.
+A two-part mlexplained series closes the section. Part 1, the intuitive explanation to batch normalization, used to sit here and is kept at the end of the page. Part2: [batch/layer/weight normalization](https://web.archive.org/web/20240412132443/http://mlexplained.com/2018/01/13/weight-normalization-and-layer-normalization-explained-normalization-in-deep-learning-part-2/) - This is a good resource for advantages for every layer: Layer, per feature in a batch, and weight - divided by the norm.
 
 <figure><img src="../.gitbook/assets/gimg-82ccffb35da6.png" alt=""><figcaption><p>BATCH NORMALIZATION</p><p>Credit: <a href="https://lh3.googleusercontent.com/IqvjdZcCmsI-rAJ4ye0aUIoyrYLXLJTE2XMeRAAMIi0MxRoSzpRaZ6Op6dWgZ1VkjvBNUcuS8Xr0V9jo7jIpE46-7ktlS9QTDf6vmM8LI4N9juxa3CaLY4B5Gkl9oNPd44DjN5Bs">copied from the original hosted image</a>.</p></figcaption></figure>
 
@@ -351,7 +351,7 @@ Dropout notes and rules of thumb aka “best practice” - (the source is kept a
 
 Recurrent layers have two kinds of dropout, which is what the open questions above were about. [Difference between LSTM ‘dropout’ and ‘recurrent_dropout’](https://stackoverflow.com/questions/44924690/keras-the-difference-between-lstm-dropout-and-lstm-recurrent-dropout) - vertical vs horizontal. The question quotes the Keras documentation, where dropout is the fraction of units to drop for the linear transformation of the inputs and recurrent_dropout the fraction for the recurrent state, and asks where each one happens. The answer:
 
-I suggest taking a look at (the first part of) [this paper](https://arxiv.org/pdf/1512.05287.pdf). Regular dropout is applied on the inputs and/or the outputs, meaning the vertical arrows from x_t and to h_t. In you add it as an argument to your layer, it will mask the inputs; you can add a Dropout layer after your recurrent layer to mask the outputs as well. Recurrent dropout masks (or "drops") the connections between the recurrent units; that would be the horizontal arrows in your picture.
+I suggest taking a look at (the first part of) [this paper](https://arxiv.org/pdf/1512.05287). Regular dropout is applied on the inputs and/or the outputs, meaning the vertical arrows from x_t and to h_t. In you add it as an argument to your layer, it will mask the inputs; you can add a Dropout layer after your recurrent layer to mask the outputs as well. Recurrent dropout masks (or "drops") the connections between the recurrent units; that would be the horizontal arrows in your picture.
 
 This picture is taken from the paper above. On the left, regular dropout on inputs and outputs. On the right, regular dropout PLUS recurrent dropout:
 
@@ -433,14 +433,14 @@ Four Towards Data Science posts tie back to earlier sections. [https://towardsda
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- NN in general. This address no longer opens: http://briandolhansky.com/blog/?tag=neural+network#show-archive
-- only for technical reasons as seen here. This address no longer opens: https://github.com/fchollet/keras/issues/3027
-- norm for rnn’s or whatever name it is in this post. This address no longer opens: https://twimlai.com/new-layer-normalization-technique-speeds-rnn-training/
-- More about Batch/layer/instance/group norm are different methods for normalizing the inputs to the layers of deep neural networks. This address no longer opens: https://nealjean.com/ml/neural-network-normalization/
-- How to read LOSS graphs (and accuracy on top). This address no longer opens: https://github.com/fchollet/keras/issues/3755
-- webpage link. This address no longer opens: http://ruder.io/optimizing-gradient-descent/
-- Keras issue. This address no longer opens: https://github.com/fchollet/keras/issues/3305
-- Dropout notes and rules of thumb aka “best practice” -. This address no longer opens: http://blog.mrtanke.com/2016/10/09/Keras-Study-Notes-3-Dropout-Regularization-for-Deep-Networks/
+- NN in general. This address no longer opens: https://web.archive.org/web/20170624213252/http://briandolhansky.com/blog/?tag=neural+network
+- only for technical reasons as seen here. This address no longer opens: https://github.com/keras-team/keras/issues/3027
+- norm for rnn’s or whatever name it is in this post. This address no longer opens: https://web.archive.org/web/20201020145004/https://twimlai.com/new-layer-normalization-technique-speeds-rnn-training/
+- More about Batch/layer/instance/group norm are different methods for normalizing the inputs to the layers of deep neural networks. This address no longer opens: https://web.archive.org/web/20251106211136/https://nealjean.com/ml/neural-network-normalization
+- How to read LOSS graphs (and accuracy on top). This address no longer opens: https://github.com/keras-team/keras/issues/3755
+- webpage link. This address no longer opens: https://web.archive.org/web/20261105180424/https://www.ruder.io/optimizing-gradient-descent/
+- Keras issue. This address no longer opens: https://github.com/keras-team/keras/issues/3305
+- Dropout notes and rules of thumb aka “best practice” -. This address no longer opens: https://web.archive.org/web/20170609121918/http://blog.mrtanke.com:80/2016/10/09/Keras-Study-Notes-3-Dropout-Regularization-for-Deep-Networks/
 - Deep Learning using Linear Support Vector Machines. This address no longer opens: http://deeplearning.net/wp-content/uploads/2013/03/dlsvm.pdf
 - Towards Data Science: 10-gradient-descent-optimisation-algorithms-86989510b5e9. This address no longer opens: https://towardsdatascience.com/10-gradient-descent-optimisation-algorithms-86989510b5e9
 - Towards Data Science: a-quick-introduction-to-derivatives-for-machine-learning-people-3cd913c5cf33. This address no longer opens: https://towardsdatascience.com/a-quick-introduction-to-derivatives-for-machine-learning-people-3cd913c5cf33
@@ -455,4 +455,4 @@ These links and images no longer work. The original wording is kept here. A same
 - Towards Data Science: understanding-the-derivative-of-the-sigmoid-function-cbfd46fb3716. This address no longer opens: https://towardsdatascience.com/understanding-the-derivative-of-the-sigmoid-function-cbfd46fb3716
 - Towards Data Science: what-data-scientists-should-know-about-multi-output-and-multi-label-training-b9d4be620e11. This address no longer opens: https://towardsdatascience.com/what-data-scientists-should-know-about-multi-output-and-multi-label-training-b9d4be620e11
 - Backstitch. This address no longer opens: http://www.danielpovey.com/files/2017_nips_backstitch.pdf
-- Part1: intuitive explanation to batch normalization. This address now points to an unrelated site: http://mlexplained.com/2018/01/10/an-intuitive-explanation-of-why-batch-normalization-really-works-normalization-in-deep-learning-part-1/
+- Part1: intuitive explanation to batch normalization. This address now points to an unrelated site: https://web.archive.org/web/20240221131750/http://mlexplained.com/2018/01/10/an-intuitive-explanation-of-why-batch-normalization-really-works-normalization-in-deep-learning-part-1/

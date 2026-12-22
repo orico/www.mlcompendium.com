@@ -50,4 +50,4 @@ Once the method and the CUPED reading are in place, the remaining question is wh
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Wasabi open source platform. This address no longer opens: https://www.intuit.com/blog/innovative-thinking/meet-wasabi-an-open-source-ab-testing-platform/
+- Wasabi open source platform. This address no longer opens: https://web.archive.org/web/20240225062855/https://www.intuit.com/blog/innovative-thinking/meet-wasabi-an-open-source-ab-testing-platform/

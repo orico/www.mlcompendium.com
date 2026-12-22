@@ -6,7 +6,7 @@ The same notes are in [Basics](../predictive-ml/audio-basics.md), [Deep Neural A
 
 ## Models
 
-The model to start from is OpenAI's Whisper. [Whisper](https://openai.com/research/whisper) is the "Introducing Whisper" announcement, and the code is on [GitHub](https://github.com/openai/whisper) as openai/whisper, "Robust Speech Recognition via Large-Scale Weak Supervision".
+The model to start from is OpenAI's Whisper. [Whisper](https://openai.com/index/whisper/) is the "Introducing Whisper" announcement, and the code is on [GitHub](https://github.com/openai/whisper) as openai/whisper, "Robust Speech Recognition via Large-Scale Weak Supervision".
 
 ## Evaluation Methods
 

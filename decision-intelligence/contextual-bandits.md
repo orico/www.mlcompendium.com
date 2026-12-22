@@ -23,4 +23,4 @@ The figure below is from that package.
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- contextualbandits.com — adapt your creative according to context and outcomes automatically without A/B-sitting your campaigns. This address no longer opens: https://www.contextualbandits.com/
+- contextualbandits.com — adapt your creative according to context and outcomes automatically without A/B-sitting your campaigns. This address no longer opens: https://web.archive.org/web/20250809185312/https://contextualbandits.com/

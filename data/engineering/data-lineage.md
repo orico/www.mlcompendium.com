@@ -19,7 +19,7 @@ Those reasons all depend on the trail actually existing. Tools and systems that 
 The definition above is the short version; these three articles are the longer reads. The first two answer what data lineage is, from Octopai and Ardoq, and the third is Select Star's complete guide to its benefits, techniques, and best practices.
 
 {% cards %}
-{% card title="What is Data Lineage?" href="https://www.octopai.com/what-is-data-lineage/" %}
+{% card title="What is Data Lineage?" href="https://web.archive.org/web/20260113124648/https://www.octopai.com/what-is-data-lineage/" %}
 {% endcard %}
 
 {% card title="Data Lineage" href="https://www.ardoq.com/knowledge-hub/data-lineage" %}
@@ -38,7 +38,7 @@ The same notes are in [Data Catalogs](../datasets/data-catalogs.md).
 The cards below are Octopai, Collibra, Azure Purview, Cloudera, Alation, and the open-source Apache Atlas. Alation now presents its product as the Alation Intelligence Operating System, aimed at getting enterprise AI right and keeping it right.
 
 {% cards %}
-{% card title="Octopai" href="https://octopai.com/" %}
+{% card title="Octopai" href="https://web.archive.org/web/20260113115255/https://www.octopai.com/" %}
 {% endcard %}
 
 {% card title="Collibra" href="https://www.collibra.com/" %}

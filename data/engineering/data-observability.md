@@ -7,7 +7,7 @@ The same notes are in [Data Quality](data-quality.md).
 
 Watching data health by hand does not scale, so the idea turns into a set of tools and a cycle for acting on what they find.
 
-[Monte Carlo](https://www.montecarlodata.com/) pitches itself as going beyond data quality to end-to-end data and AI observability for enterprise teams. [BigEye](https://www.bigeye.com/) is the data and AI trust platform for large enterprises, combining data observability, end-to-end lineage, and governance. [Databand](http://web.archive.org/web/20231208161414/https://databand.ai/), read through its archived page, is the proactive observability platform that tries to catch bad data before it impacts the business. Its explainer, [What is data observability](http://web.archive.org/web/20231208161417/https://databand.ai/data-observability/), defines the term as an umbrella of activities and technologies that let you identify, troubleshoot, and resolve data issues in near real-time, and it frames the work as a cycle:
+[Monte Carlo](https://montecarlo.ai/) pitches itself as going beyond data quality to end-to-end data and AI observability for enterprise teams. [BigEye](https://www.bigeye.com/) is the data and AI trust platform for large enterprises, combining data observability, end-to-end lineage, and governance. [Databand](http://web.archive.org/web/20231208161414/https://databand.ai/), read through its archived page, is the proactive observability platform that tries to catch bad data before it impacts the business. Its explainer, [What is data observability](http://web.archive.org/web/20231208161417/https://databand.ai/data-observability/), defines the term as an umbrella of activities and technologies that let you identify, troubleshoot, and resolve data issues in near real-time, and it frames the work as a cycle:
 
 > The DataOps cycle outlines the fundamental activities needed to improve how data is managed within the DataOps workflow. This cycle consists of three distinct stages: Detection, Awareness, and Iteration.
 
@@ -36,5 +36,5 @@ The figure below sketches that comparison; the credit is nielsen Ilai Malka.
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Databand. This address no longer opens: https://databand.ai
-- What is data observability and what is the dataOps cycle. This address no longer opens: https://databand.ai/data-observability/
+- Databand. This address no longer opens: https://web.archive.org/web/20231208161414/https://databand.ai/
+- What is data observability and what is the dataOps cycle. This address no longer opens: https://web.archive.org/web/20231208161417/https://databand.ai/data-observability/

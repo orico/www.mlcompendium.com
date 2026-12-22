@@ -24,9 +24,9 @@ Regulation says what must hold; the FAT research community works out how to meas
 
 FAT ML publishes its [Principles and best practices](https://www.fatml.org/resources/principles-and-best-practices) and a list of [projects](https://www.fatml.org/resources/relevant-projects). The related conference is [FAccT](https://facctconference.org/) - A computer science conference with a cross-disciplinary focus that brings together researchers and practitioners interested in fairness, accountability, and transparency in socio-technical systems.
 
-Fairness is not always a cost. The OpenReview [Paper - there is no fairness, enforcing fairness can improve accuracy](https://openreview.net/forum?id=wXoHN-Zoel) makes that case. Companies state their own frameworks: [Google on responsible ai practices](https://ai.google/responsibilities/responsible-ai-practices/) is Google's AI Principles, a guiding framework for responsible development and use of AI alongside transparency and accountability in its development process. And the explanation problem from the previous page returns in [Bengio on ai](https://www.wired.com/story/ai-pioneer-algorithms-understand-why/), Will Knight's Wired piece on how deep learning is good at finding patterns in reams of data but can't explain how they're connected, and on Yoshua Bengio wanting his algorithms to understand the "why".
+Fairness is not always a cost. The OpenReview [Paper - there is no fairness, enforcing fairness can improve accuracy](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DwXoHN-Zoel) makes that case. Companies state their own frameworks: [Google on responsible ai practices](https://web.archive.org/web/20230507073817/https://ai.google/responsibilities/responsible-ai-practices/) is Google's AI Principles, a guiding framework for responsible development and use of AI alongside transparency and accountability in its development process. And the explanation problem from the previous page returns in [Bengio on ai](https://www.wired.com/story/ai-pioneer-algorithms-understand-why/), Will Knight's Wired piece on how deep learning is good at finding patterns in reams of data but can't explain how they're connected, and on Yoshua Bengio wanting his algorithms to understand the "why".
 
-Fairness can also be attacked. [Poisoning attacks on fairness](https://arxiv.org/pdf/2004.07401.pdf) - Research in adversarial machine learning has shown how the performance of machine learning models can be seriously compromised by injecting even a small fraction of poisoning points into the training data. We empirically show that our attack is effective not only in the white-box setting, in which the attacker has full access to the target model, but also in a more challenging black-box scenario in which the attacks are optimized against a substitute model and then transferred to the target model
+Fairness can also be attacked. [Poisoning attacks on fairness](https://arxiv.org/pdf/2004.07401) - Research in adversarial machine learning has shown how the performance of machine learning models can be seriously compromised by injecting even a small fraction of poisoning points into the training data. We empirically show that our attack is effective not only in the white-box setting, in which the attacker has full access to the target model, but also in a more challenging black-box scenario in which the attacks are optimized against a substitute model and then transferred to the target model
 
 For a guided tour, the AI Bias & Fairness [series of articles](https://jonathan-hui.medium.com/ai-bias-fairness-series-ce21ebf7b2e9) about Bias Fairness Johnathan Hui runs in five parts:
 
@@ -38,7 +38,7 @@ For a guided tour, the AI Bias & Fairness [series of articles](https://jonathan-
 
 ### BIAS
 
-Once the kinds of bias have names, they have to be watched in a running model. Gabe Barcelos's "Understanding Bias in Machine Learning Models", arize.ai on [model bias](https://arize.com/understanding-bias-in-ml-models/#MLMonitoring), covers the types of bias in developing ML models, methods to detect them, their impact, and best practices for avoiding them at each stage of the pipeline. The figure below is the monitoring view.
+Once the kinds of bias have names, they have to be watched in a running model. Gabe Barcelos's "Understanding Bias in Machine Learning Models", arize.ai on [model bias](https://arize.com/blog/understanding-bias-in-ml-models/), covers the types of bias in developing ML models, methods to detect them, their impact, and best practices for avoiding them at each stage of the pipeline. The figure below is the monitoring view.
 
  <figure><img src="../.gitbook/assets/image (33).png" alt=""><figcaption><p>Model bias monitoring.</p></figcaption></figure>
 
@@ -61,7 +61,7 @@ This is done iteratively on the neutralized output, i.e., in the second iteratio
 
 Removing a direction from the embedding leaves the training data untouched, which raises the next question. Can we extinct predictive samples? Its an open question, Maybe we can use influence functions?
 
- [Understanding Black-box Predictions via Influence Functions](https://arxiv.org/pdf/1703.04730.pdf) - How can we explain the predictions of a blackbox model? In this paper, we use influence functions — a classic technique from robust statistics — to trace a model’s prediction through the learning algorithm and back to its training data, thereby identifying training points most responsible for a given prediction.
+ [Understanding Black-box Predictions via Influence Functions](https://arxiv.org/pdf/1703.04730) - How can we explain the predictions of a blackbox model? In this paper, we use influence functions — a classic technique from robust statistics — to trace a model’s prediction through the learning algorithm and back to its training data, thereby identifying training points most responsible for a given prediction.
 
  We show that even on non-convex and non-differentiable models where the theory breaks down, approximations to influence functions can still provide valuable information. On linear models and convolutional neural networks, we demonstrate that influence functions are useful for multiple purposes: understanding model behavior, debugging models, detecting dataset errors, and even creating visually indistinguishable training-set attacks.
 
@@ -121,7 +121,7 @@ When noise is too blunt, the alternative is to find and remove the identifying t
 
 ### DE-ANONYMIZATION
 
-Anonymization only matters if the data cannot be pulled back out, and large language models show that it can. GPT2 - [Of language datasets](https://arxiv.org/pdf/2012.07805.pdf) is the paper on extracting training data from large language models; the figure below is from it.
+Anonymization only matters if the data cannot be pulled back out, and large language models show that it can. GPT2 - [Of language datasets](https://arxiv.org/pdf/2012.07805) is the paper on extracting training data from large language models; the figure below is from it.
 
  <figure><img src="../.gitbook/assets/gimg-8ac1c5d97153.png" alt=""><figcaption><p>Of language datasets.</p><p>Credit: <a href="https://lh5.googleusercontent.com/XkrwLQ2tm0xAA3bvGOQ5H3WkwWOgSwpzFal4rvRrTmcB6vzSrbGO-OK8Q8vxdQ4zhbT__MJyfbpwnIesc5BPmCdhr210Vlqy7pjipEbgezxW9WcP1CxL7uQsPQuIgmGCr1LHJY9w">copied from the original hosted image</a>.</p></figcaption></figure>
 
@@ -133,8 +133,8 @@ That brings the page back to where it started, regulation. Preparing for EU regu
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- EIOPA - regulation for insurance companies. This address no longer opens: https://www.eiopa.europa.eu/content/eiopa-publishes-report-artificial-intelligence-governance-principles_en
+- EIOPA - regulation for insurance companies. This address no longer opens: https://web.archive.org/web/20210912102152/https://www.eiopa.europa.eu/content/eiopa-publishes-report-artificial-intelligence-governance-principles_en
 - Sk-lego. This address no longer opens: https://scikit-lego.readthedocs.io/en/latest/fairness.html
-- Differential privacy. This address no longer opens: https://georgianpartners.com/what-is-differential-privacy/
-- Privacy in DataScience. This address now points to an unrelated site: http://www.unsupervised-podcast.xyz/ab55d406
-- Fairness in AI. This address now points to an unrelated site: http://www.unsupervised-podcast.xyz/5d7fc118
+- Differential privacy. This address no longer opens: https://web.archive.org/web/20191016100038/https://georgianpartners.com/what-is-differential-privacy/
+- Privacy in DataScience. This address now points to an unrelated site: https://web.archive.org/web/20200808133927/http://www.unsupervised-podcast.xyz:80/ab55d406
+- Fairness in AI. This address now points to an unrelated site: https://web.archive.org/web/20200808133922/http://www.unsupervised-podcast.xyz:80/5d7fc118

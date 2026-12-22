@@ -7,20 +7,20 @@ The same notes are in [Data Engineering](data-engineering.md).
 
 The general prompts come first, because they test experience before they test theory. The first eight come from LinkedIn's interviewing resources for data engineers, which cover interview strategies, the best questions for assessing a candidate, and how to improve the interview process; the rest are about BigQuery, Spark, and ETL.
 
-1. [What scales of data have you worked with in the past?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-2. [How do you generally work with the departments that make use of your data?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-4. [Describe a time when you found a new use case for an existing database.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-5. [Describe the most challenging project you’ve worked on. What was your role?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+1. [What scales of data have you worked with in the past?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+2. [How do you generally work with the departments that make use of your data?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+4. [Describe a time when you found a new use case for an existing database.](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+5. [Describe the most challenging project you’ve worked on. What was your role?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
 9. What are the considerations when choosing methods of ingesting data to BigQuery?
 10. Have you worked with data science teams? What were your responsibilities?
 11. What are the considerations of choosing Spark vs BigQuery?
 12. What are the differences between ETL and ELT?
 
-For the last question, [1](https://www.guru99.com/etl-vs-elt.html) is Guru99's ETL vs ELT comparison, and [2](https://www.xplenty.com/blog/etl-vs-elt/) is Mark Smallcombe's five critical differences, weighing cost, data type and volume, and other factors that shape the integration method. A third source used to sit here and is kept at the end of the page.
+For the last question, [1](https://www.guru99.com/etl-vs-elt.html) is Guru99's ETL vs ELT comparison, and [2](https://www.integrate.io/blog/etl-vs-elt/) is Mark Smallcombe's five critical differences, weighing cost, data type and volume, and other factors that shape the integration method. A third source used to sit here and is kept at the end of the page.
 
 The same notes are in [Data Pipelines](../processing/data-pipelines.md).
 
@@ -30,7 +30,7 @@ The three figures below draw the difference; the first is credited to guru99/dav
 
 <figure><img src="../../ops/.gitbook/assets/1" alt=""><figcaption><p>ETL and ELT</p></figcaption></figure>
 
-<figure><img src="../../ops/.gitbook/assets/2" alt=""><figcaption><p>ETL and ELT</p><p>Credit: <a href="https://www.xplenty.com/blog/etl-vs-elt/">mark smallcombe</a></p></figcaption></figure>
+<figure><img src="../../ops/.gitbook/assets/2" alt=""><figcaption><p>ETL and ELT</p><p>Credit: <a href="https://www.integrate.io/blog/etl-vs-elt/">mark smallcombe</a></p></figcaption></figure>
 
 ## More question banks
 
@@ -68,4 +68,4 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - 3. This address no longer opens: https://blog.panoply.io/etl-vs-elt-the-difference-is-in-the-how
-- Can you explain the parquet file format? This address no longer opens: https://parquet.apache.org/documentation/latest/
+- Can you explain the parquet file format? This address no longer opens: https://web.archive.org/web/20220214185029/https://parquet.apache.org/documentation/latest/

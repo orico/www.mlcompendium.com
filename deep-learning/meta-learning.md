@@ -39,7 +39,7 @@ The first group automates the whole pipeline, starting from that WEKA line of wo
 
 The same notes are in [Genetic Algorithms & Genetic Programming](../predictive-ml/genetic-algorithms-and-genetic-programming.md).
 
-[AutoWEKA](http://www.cs.ubc.ca/labs/beta/Projects/autoweka/) is an approach for the simultaneous selection of a machine learning algorithm and its hyperparameters; combined with the [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) package it automatically yields good models for a wide variety of data sets. [Auto-sklearn](https://automl.github.io/auto-sklearn/master/) is an extension of AutoWEKA using the Python library [scikit-learn](http://scikit-learn.org/stable/) which is a drop-in replacement for regular scikit-learn classifiers and regressors. [TPOT](http://epistasislab.github.io/tpot/) is a data-science assistant which optimizes machine learning pipelines using genetic programming.
+[AutoWEKA](https://www.cs.ubc.ca/labs/algorithms/Projects/autoweka/) is an approach for the simultaneous selection of a machine learning algorithm and its hyperparameters; combined with the [WEKA](https://ml.cms.waikato.ac.nz/weka/) package it automatically yields good models for a wide variety of data sets. [Auto-sklearn](https://automl.github.io/auto-sklearn/master/) is an extension of AutoWEKA using the Python library [scikit-learn](http://scikit-learn.org/stable/) which is a drop-in replacement for regular scikit-learn classifiers and regressors. [TPOT](http://epistasislab.github.io/tpot/) is a data-science assistant which optimizes machine learning pipelines using genetic programming.
 
 The platform vendors ship their own. (google) [H2O AutoML](https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html) is the H2O AutoML documentation; it provides automated model selection and ensembling for the [H2O machine learning and data analytics platform](https://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html). Google Brain AutoML is on ( [git](https://github.com/google/automl). [TransmogrifAI](https://github.com/salesforce/TransmogrifAI) is an AutoML library running on top of Spark. [MLBoX](https://github.com/AxeldeRomblay/MLBox) is an AutoML library with three components: preprocessing, optimisation and prediction
 
@@ -71,7 +71,7 @@ The reading here is automated feature engineering on medium by will koehrsen: [h
 
 ## PYCARET
 
-After the systems and the separate search tools, PyCaret wraps the whole path in a few calls. [1. What is? by vidhaya](https://www.analyticsvidhya.com/blog/2020/05/pycaret-machine-learning-model-seconds/) is the Analytics Vidhya post on using PyCaret to build a model in seconds when running low on time. [PyCaret](https://pycaret.org/) is an open-source, machine learning library in Python that helps you from data preparation to model deployment. It is easy to use and you can do almost every data science project task with just one line of code.
+After the systems and the separate search tools, PyCaret wraps the whole path in a few calls. [1. What is? by vidhaya](https://www.analyticsvidhya.com/blog/2020/05/pycaret-machine-learning-model-seconds/) is the Analytics Vidhya post on using PyCaret to build a model in seconds when running low on time. [PyCaret](https://web.archive.org/web/20261219100342/http://pycaret.org/) is an open-source, machine learning library in Python that helps you from data preparation to model deployment. It is easy to use and you can do almost every data science project task with just one line of code.
 
 ## Deprecated links
 
@@ -79,9 +79,9 @@ After the systems and the separate search tools, PyCaret wraps the whole path in
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Auto-sklearn. This address no longer opens: http://automl.github.io/auto-sklearn/stable/
-- H2O AutoML. This address no longer opens: http://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html
-- H2O machine learning and data analytics platform. This address no longer opens: http://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html
+- Auto-sklearn. This address no longer opens: https://web.archive.org/web/20190330075550/https://automl.github.io/auto-sklearn/stable/
+- H2O AutoML. This address no longer opens: https://web.archive.org/web/20261212082802/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/automl.html
+- H2O machine learning and data analytics platform. This address no longer opens: https://web.archive.org/web/20261103183818/https://docs.h2o.ai/h2o/latest-stable/h2o-docs/welcome.html
 - 2 (MLJar TDS). This address no longer opens: https://towardsdatascience.com/automating-eda-machine-learning-6ddb76c1eb4d
-- BOHB: Bayesian Optimization combined with HyperBand. This address no longer opens: https://www.automl.org/automl/bohb/
-- RoBO – Robust Bayesian Optimization framework. This address no longer opens: http://www.automl.org/automl/robo/
+- BOHB: Bayesian Optimization combined with HyperBand. This address no longer opens: https://web.archive.org/web/20260719124041/https://www.automl.org/automl/bohb/
+- RoBO – Robust Bayesian Optimization framework. This address no longer opens: https://web.archive.org/web/20260413055820/https://www.automl.org/automl/robo/

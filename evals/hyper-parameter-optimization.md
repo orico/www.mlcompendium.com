@@ -4,7 +4,7 @@ Once a model has a metric, the next question is which settings get the best scor
 
 The same notes are in [Drift](../ai-engineering/mlops/mlops-monitoring-and-alerts.md#drift), [HYPER PARAM GRID SEARCHES](../deep-learning/deep-neural-nets.md#hyper-param-grid-searches), and [Hyper param optimization](../deep-learning/meta-learning.md#hyper-param-optimization).
 
-[**Using HyperOpt**](http://hyperopt.github.io/hyperopt/) is the documentation for Hyperopt, Distributed Asynchronous Hyper-parameter Optimization. It offers **Random Search** and **Tree of Parzen Estimators (TPE)**. Hyperopt has been designed to accommodate Bayesian optimization algorithms based on Gaussian processes and regression trees, but these are not currently implemented. All algorithms can be run either serially, or in parallel by communicating via [**MongoDB**](http://www.mongodb.org/).
+[**Using HyperOpt**](http://hyperopt.github.io/hyperopt/) is the documentation for Hyperopt, Distributed Asynchronous Hyper-parameter Optimization. It offers **Random Search** and **Tree of Parzen Estimators (TPE)**. Hyperopt has been designed to accommodate Bayesian optimization algorithms based on Gaussian processes and regression trees, but these are not currently implemented. All algorithms can be run either serially, or in parallel by communicating via [**MongoDB**](https://www.mongodb.com/).
 
 Search is only half of the job; the other half is keeping the results, which is why this page overlaps with Mlflow, Hyperparameterhunter, hyperopt, concept drift, and unit tests. The overview that tied those together no longer opens and is kept at the end of the page. The same notes are in [ML Experiment Management](../ai-engineering/mlops/experiment-management.md).
 

@@ -19,19 +19,19 @@ The price of the loop is that the vanishing gradient is 100 times worse. Gate ne
 
 Before the cells, the setup question is (how to initialize?). Benchmarking RNN networks for text - don't worry about initialization, use normalization and GRU for big networks; that benchmark is kept at the end of the page.
 
- Experimental improvements came next, around speed. [Ref](https://arxiv.org/abs/1709.02755) - ”Simplified RNN, with pytorch implementation” - is Simple Recurrent Units for Highly Parallelizable Recurrence, changing the underlying mechanism in RNNs for the purpose of parallelizing calculation, seems to work nicely in terms of speed, not sure about state of the art results. There is a [Controversy regarding said work](https://www.facebook.com/cho.k.hyun/posts/10208564563785149), a post by Kyunghyun Cho: the author claims he already mentioned these ideas (QRNN) [first](https://www.reddit.com/r/MachineLearning/comments/6zduh2/r_170902755_training_rnns_as_fast_as_cnns/dmv9gnh/), a year before, however it seems like his ideas have also been reviewed as [incremental](https://openreview.net/forum?id=H1zJ-v5xl) (PixelRNN). Its probably best to read all 3 papers in chronological order and use the most optimal solution.
+ Experimental improvements came next, around speed. [Ref](https://arxiv.org/abs/1709.02755) - ”Simplified RNN, with pytorch implementation” - is Simple Recurrent Units for Highly Parallelizable Recurrence, changing the underlying mechanism in RNNs for the purpose of parallelizing calculation, seems to work nicely in terms of speed, not sure about state of the art results. There is a [Controversy regarding said work](https://www.facebook.com/cho.k.hyun/posts/10208564563785149), a post by Kyunghyun Cho: the author claims he already mentioned these ideas (QRNN) [first](https://www.reddit.com/r/MachineLearning/comments/6zduh2/r_170902755_training_rnns_as_fast_as_cnns/dmv9gnh/), a year before, however it seems like his ideas have also been reviewed as [incremental](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DH1zJ-v5xl) (PixelRNN). Its probably best to read all 3 papers in chronological order and use the most optimal solution.
 
 To try such cells yourself, [RNNCELLS - recurrent shop](https://github.com/farizrahman4u/recurrentshop), enables you to build complex rnns with keras. Details on their significance are inside the link.
 
 Real sequences have different lengths, which is what masking handles. Masking for RNNs - the ideas is simple, we want to use variable length inputs, although rnns do use that, they require a fixed size input. So masking of 1’s and 0’s will help it understand the real size or where the information is in the input. Motivation: Padded inputs are going to contribute to our loss and we dont want that. [Source 1](https://www.quora.com/What-is-masking-in-a-recurrent-neural-network-RNN) is the question of what masking in a recurrent neural network is, and [source 2](https://r2rt.com/recurrent-neural-networks-in-tensorflow-iii-variable-length-sequences.html) is R2RT on variable length sequences in TensorFlow RNNs.
 
-Visual attention RNNS - Same idea as masking but on a window-based cnn. [Paper](https://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf) is the recurrent models of visual attention paper.
+Visual attention RNNS - Same idea as masking but on a window-based cnn. [Paper](https://web.archive.org/web/20161204154038/http://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf/) is the recurrent models of visual attention paper.
 
 ## BACK PROPAGATION
 
 Training that loop still comes down to back propagation, and it is easiest to see on a small net after the RNN basics above.
 
-[A great Slide about back prop, on a simple 3 neuron network, with very easy to understand calculations.](https://www.slideshare.net/AhmedGadFCIT/backpropagation-understanding-how-to-update-anns-weights-stepbystep) The slides walk how to update the weights step by step.
+[A great Slide about back prop, on a simple 3 neuron network, with very easy to understand calculations.](https://www.slideshare.net/slideshow/backpropagation-understanding-how-to-update-anns-weights-stepbystep/81997337) The slides walk how to update the weights step by step.
 
 ## LSTM
 
@@ -43,7 +43,7 @@ The best, hands down, lstm post out there is colah's. LSTM - [what is?](http://c
 
 The cell in the figure carries two states. [Hidden state vs cell state](https://www.quora.com/How-is-the-hidden-state-h-different-from-the-memory-c-in-an-LSTM-cell) - you have to understand this concept before you dive in. i.e, Hidden state is overall state of what we have seen so far. Cell state is selective memory of the past. The hidden state (h) carries the information about what an RNN cell has seen over the time and supply it to the present time such that a loss function is not just dependent upon the data it is seeing in this time instant, but also, data it has seen historically. Illustrated rnn lstm gru is linked at the end of the sequence analysis section.
 
-With the cell understood, the variants can be compared. [Paper](https://arxiv.org/pdf/1503.04069.pdf) - a comparison of many LSTMs variants and they are pretty much the same performance wise. The same [Paper](https://arxiv.org/pdf/1503.04069.pdf) - comparison of lstm variants, vanilla is mostly the best, forget and output gates are the most important in terms of performance. Other conclusions in the paper..
+With the cell understood, the variants can be compared. [Paper](https://arxiv.org/pdf/1503.04069) - a comparison of many LSTMs variants and they are pretty much the same performance wise. The same [Paper](https://arxiv.org/pdf/1503.04069) - comparison of lstm variants, vanilla is mostly the best, forget and output gates are the most important in terms of performance. Other conclusions in the paper..
 
 Then comes practice in Keras, mostly from Jason Brownlee's Machine Learning Mastery. Master on [unrolling RNN’s introductory post](https://machinelearningmastery.com/rnn-unrolling/) is A Gentle Introduction to RNN Unrolling, which explains how the cycles in the network graph are unrolled so you can see how information moves through time. Mastery on [under/over fitting lstms](https://machinelearningmastery.com/diagnose-overfitting-underfitting-lstm-models/) - but makes sense for all types of networks. Mastery on r [eturn\_sequence and return\_state in keras LSTM](https://machinelearningmastery.com/return-sequences-and-return-states-for-lstms-in-keras/) is the Difference Between Return Sequences and Return States for LSTMs in Keras, and its three conclusions are:
 
@@ -84,7 +84,7 @@ Return\_sequence is needed for stacked LSTM layers.
 
 Stacking makes input shapes easy to get wrong. [Keras Input shape](https://stackoverflow.com/questions/44747343/keras-input-explanation-input-shape-units-batch-size-dim-etc) - a good explanation about differences between input\_shape, dim, and what is. Additionally about layer calculation of inputs and output based on input shape, and sequence model vs API model.
 
-Which cell to pick is still open. A comparison of LSTM/GRU/MGU with batch normalization and various initializations, GRu/Xavier/Batch are the best and recommended for RNN; that comparison is kept at the end of the page. [Benchmarking LSTM variants](http://proceedings.mlr.press/v37/jozefowicz15.pdf): - An Empirical Exploration of Recurrent Network Architectures - it looks like LSTM and GRU are competitive to mutation (i believe its only in pytorch) adding a bias to LSTM works (a bias of 1 as recommended in the [paper](https://pdfs.semanticscholar.org/1154/0131eae85b2e11d53df7f1360eeb6476e7f4.pdf), Learning to Forget: Continual Prediction with LSTM), but generally speaking there is no conclusive empirical evidence that says one type of network is better than the other for all tests, but the mutated networks tend to win over lstm\gru variants.
+Which cell to pick is still open. A comparison of LSTM/GRU/MGU with batch normalization and various initializations, GRu/Xavier/Batch are the best and recommended for RNN; that comparison is kept at the end of the page. [Benchmarking LSTM variants](http://proceedings.mlr.press/v37/jozefowicz15.pdf): - An Empirical Exploration of Recurrent Network Architectures - it looks like LSTM and GRU are competitive to mutation (i believe its only in pytorch) adding a bias to LSTM works (a bias of 1 as recommended in the [paper](https://www.semanticscholar.org/paper/Learning-to-Forget%3A-Continual-Prediction-with-LSTM-Gers-Schmidhuber/11540131eae85b2e11d53df7f1360eeb6476e7f4?p2df), Learning to Forget: Continual Prediction with LSTM), but generally speaking there is no conclusive empirical evidence that says one type of network is better than the other for all tests, but the mutated networks tend to win over lstm\gru variants.
 
 That forget-gate bias is one flag in Keras. [BIAS 1 in keras](https://keras.io/layers/recurrent/#lstm) - unit\_forget\_bias: Boolean. If True, add 1 to the bias of the forget gate at initializationSetting it to true will also force bias\_initializer="zeros". This is recommended in Jozefowicz et al.
 
@@ -133,7 +133,7 @@ After the LSTM, the GRU is a lighter recurrent cell built from just two gates.
 
 A tutorial about GRU - To solve the vanishing gradient problem of a standard RNN, GRU uses, so called, update gate and reset gate. Basically, these are two vectors which decide what information should be passed to the output. The special thing about them is that they can be trained to keep information from long ago, without washing it through time or remove information which is irrelevant to the prediction. The update gate helps the model to determine how much of the past information (from previous time steps) needs to be passed along to the future. Reset gate essentially, this gate is used from the model to decide how much of the past information to forget.
 
-Another cell in this family is the RECURRENT WEIGHTED AVERAGE (RNN-WA). What is? (a type of cell that converges to higher accuracy faster than LSTM. It implements attention into the recurrent neural network. The keras implementation is available at [https://github.com/keisuke-nakata/rwa](https://github.com/keisuke-nakata/rwa), and the whitepaper is at [https://arxiv.org/pdf/1703.01253.pdf](https://arxiv.org/pdf/1703.01253.pdf).
+Another cell in this family is the RECURRENT WEIGHTED AVERAGE (RNN-WA). What is? (a type of cell that converges to higher accuracy faster than LSTM. It implements attention into the recurrent neural network. The keras implementation is available at [https://github.com/keisuke-nakata/rwa](https://github.com/keisuke-nakata/rwa), and the whitepaper is at [https://arxiv.org/pdf/1703.01253](https://arxiv.org/pdf/1703.01253).
 
 <figure><img src="../.gitbook/assets/gimg-cec32ffb3999.png" alt=""><figcaption><p>GRU</p><p>Credit: <a href="https://lh6.googleusercontent.com/OgNIg0_EssPKTLuvrFf2cz3R89QeP4FYh7kLrk0J-_AIDjcgaVirW_d668aFDlPXW8mSF2CBtHDgCpiQoFDgc12bChOeePfbyWq1-ybMDdZSga6ezEdr16dKjiFEok8Oajn5XLFm">copied from the original hosted image</a>.</p></figcaption></figure>
 
@@ -141,7 +141,7 @@ Another cell in this family is the RECURRENT WEIGHTED AVERAGE (RNN-WA). What is?
 
 Every cell above was trained with labels; these papers train an LSTM without them.
 
-The first is the [Paper](ftp://ftp.idsia.ch/pub/juergen/icann2001unsup.pdf), then [paper2](https://arxiv.org/pdf/1502.04681.pdf). [paper3](https://arxiv.org/abs/1709.02081) is An unsupervised long short-term memory neural network for event detection in cell videos. For code, see the Reddit thread on unsupervised LSTM [In keras](https://www.reddit.com/r/MachineLearning/comments/4adrie/unsupervised_lstm_using_keras/).
+The first is the [Paper](ftp://ftp.idsia.ch/pub/juergen/icann2001unsup.pdf), then [paper2](https://arxiv.org/pdf/1502.04681). [paper3](https://arxiv.org/abs/1709.02081) is An unsupervised long short-term memory neural network for event detection in cell videos. For code, see the Reddit thread on unsupervised LSTM [In keras](https://www.reddit.com/r/MachineLearning/comments/4adrie/unsupervised_lstm_using_keras/).
 
 ## QRNN
 
@@ -165,8 +165,8 @@ For a visual recap of the cells on this page, the Towards Data Science post anim
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 - Towards Data Science: qrnn-a-potential-competitor-to-the-transformer-86b5aef6c137. This address no longer opens: https://towardsdatascience.com/qrnn-a-potential-competitor-to-the-transformer-86b5aef6c137
-- Benchmarking RNN networks for text. This address no longer opens: https://danijar.com/benchmarking-recurrent-networks-for-language-modeling
-- Philippe remy. This address no longer opens: http://philipperemy.github.io/keras-stateful-lstm/
-- comparison. This address no longer opens: https://danijar.com/language-modeling-with-layer-norm-and-gru/
+- Benchmarking RNN networks for text. This address no longer opens: https://web.archive.org/web/20170901042055/http://danijar.com:80/benchmarking-recurrent-networks-for-language-modeling
+- Philippe remy. This address no longer opens: https://web.archive.org/web/20260404011845/http://philipperemy.github.io/keras-stateful-lstm/
+- comparison. This address no longer opens: https://web.archive.org/web/20191122195621/https://danijar.com/language-modeling-with-layer-norm-and-gru/
 - Jozefowicz et al.. This address no longer opens: http://www.jmlr.org/proceedings/papers/v37/jozefowicz15.pdf
 - githubcode. This address no longer opens: https://github.com/keras-team/keras/blob/master/examples/mnist_hierarchical_rnn.py
