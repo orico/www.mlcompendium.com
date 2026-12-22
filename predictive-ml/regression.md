@@ -20,17 +20,17 @@ When the data is large, [Lightning](https://github.com/scikit-learn-contrib/ligh
 
 <figure><img src="../.gitbook/assets/gimg-8b37986fda51.png" alt=""><figcaption><p>Figure.</p><p>Credit: <a href="https://lh6.googleusercontent.com/IP4Qg9ynzzWdjcFVqiy9TJfOzX7l8_9t8upL8ORVj4zHie6p1GKnuOoWBvth6yXCBQjmGi6W8wXVNPfBQkNwJqdo29TB6y3YTe23PsMOwgES9uF6U_8iGaYu8jHvmG2zvjriT3QV">copied from the original hosted image</a>.</p></figcaption></figure>
 
-Linear regression itself is marked TBC. Beyond it, most classifiers have a regression twin. CART - [classification and regression tree](http://www.simafore.com/blog/bid/62482/2-main-differences-between-classification-and-regression-trees), basically the diff between classification and regression trees - instead of IG we use sum squared error.
+Linear regression itself is marked TBC. Beyond it, most classifiers have a regression twin. CART - [classification and regression tree](https://www.simafore.com/2-main-differences-between-classification-and-regression-trees/), basically the diff between classification and regression trees - instead of IG we use sum squared error.
 
 The same notes are in [CART TREES](decision-trees.md#cart-trees).
 
 SVR is regression based svm, with kernel only. [NNR](https://deeplearning4j.org/linear-regression)- regression based NN, one output node, points at the Eclipse Deeplearning4j project.
 
-Logistic regression is the odd one out, a regressor used to classify. [LOGREG](http://www.statisticssolutions.com/what-is-logistic-regression/) - Logistic regression - is used as a classification algo to describe data and to explain the relationship between one dependent binary variable and one or more nominal, ordinal, interval or ratio-level independent variables. Output is BINARY. I.e., If the likelihood of killing the bug is > 0.5 it is assumed dead, if it is < 0.5 it is assumed alive. It assumes a binary outcome, assumes no outliers, and assumes no intercorrelations among predictors (inputs?).
+Logistic regression is the odd one out, a regressor used to classify. [LOGREG](https://www.statisticssolutions.com/free-resources/directory-of-statistical-analyses/what-is-logistic-regression/) - Logistic regression - is used as a classification algo to describe data and to explain the relationship between one dependent binary variable and one or more nominal, ordinal, interval or ratio-level independent variables. Output is BINARY. I.e., If the likelihood of killing the bug is > 0.5 it is assumed dead, if it is < 0.5 it is assumed alive. It assumes a binary outcome, assumes no outliers, and assumes no intercorrelations among predictors (inputs?).
 
 Regression Measurements:
 
-Once a regressor is fitted, the first number people check is R^2, and it can mislead. The Minitab blog post on five reasons why your R-squared can be too high lists [several reasons it can be too high.](http://blog.minitab.com/blog/adventures-in-statistics-2/five-reasons-why-your-r-squared-can-be-too-high) The author's short version: too many variables, overfitting, and in time series, seasonality trends can cause this. The other common pair is [RMSE vs MAE](https://medium.com/human-in-a-machine-world/mae-and-rmse-which-metric-is-better-e60ac3bde13d), a post on which of those two most common accuracy metrics for continuous variables is better, noting that publications now mostly use RMSE or some version of R-squared.
+Once a regressor is fitted, the first number people check is R^2, and it can mislead. The Minitab blog post on five reasons why your R-squared can be too high lists [several reasons it can be too high.](https://blog.minitab.com/en/blog/adventures-in-statistics-2/five-reasons-why-your-r-squared-can-be-too-high) The author's short version: too many variables, overfitting, and in time series, seasonality trends can cause this. The other common pair is [RMSE vs MAE](https://medium.com/human-in-a-machine-world/mae-and-rmse-which-metric-is-better-e60ac3bde13d), a post on which of those two most common accuracy metrics for continuous variables is better, noting that publications now mostly use RMSE or some version of R-squared.
 
 #### KERNEL REGRESSION
 

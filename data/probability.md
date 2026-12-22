@@ -6,19 +6,19 @@ The same notes are in [Distribution](distribution.md) and [Probability & Statist
 
 ## Probability crib figures
 
-The first step is visual. These four crib sheets from [en.wikipedia.org](https://en.wikipedia.org/) put the basic probability ideas on one screen before any density function appears.
+The first step is visual. These four crib sheets from [en.wikipedia.org](https://en.wikipedia.org/wiki/Main_Page) put the basic probability ideas on one screen before any density function appears.
 
-<figure><img src="../.gitbook/assets/gimg-c0758b95a577.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/">en.wikipedia.org</a>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gimg-c0758b95a577.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/wiki/Main_Page">en.wikipedia.org</a>.</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/gimg-548a6386a5ac.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/">en.wikipedia.org</a>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gimg-548a6386a5ac.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/wiki/Main_Page">en.wikipedia.org</a>.</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/gimg-17d46a314d25.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/">en.wikipedia.org</a>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gimg-17d46a314d25.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/wiki/Main_Page">en.wikipedia.org</a>.</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/gimg-e31bb8b7775a.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/">en.wikipedia.org</a>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gimg-e31bb8b7775a.png" alt=""><figcaption><p>Probability crib figure.</p><p>Credit: by <a href="https://en.wikipedia.org/wiki/Main_Page">en.wikipedia.org</a>.</p></figcaption></figure>
 
 ## PDF (probability density function)
 
-Once the pictures are familiar, the next question is how to get a PDF out of real sample data in code. The [Tutorial in scipy](https://oneau.wordpress.com/2011/02/28/simple-statistics-with-scipy/) is the "Simple statistics with SciPy" post on Comfort at 1 AU, the starting point for doing this in SciPy. The [Array-based tutorial in python with PDF and KDE](http://firsttimeprogrammer.blogspot.co.il/2015/01/how-to-estimate-probability-density.html) shows how to estimate a probability density function from sample data with Python, on a blog of statistics and machine-learning experiments in Python, R, and Java. The [Summary of univariate distribution including pdf methods](https://www.johndcook.com/blog/distributions_scipy/) is a set of notes on probability distribution functions in Python using SciPy, useful as a reference once the first estimate works.
+Once the pictures are familiar, the next question is how to get a PDF out of real sample data in code. The [Tutorial in scipy](https://oneau.wordpress.com/2011/02/28/simple-statistics-with-scipy/) is the "Simple statistics with SciPy" post on Comfort at 1 AU, the starting point for doing this in SciPy. The [Array-based tutorial in python with PDF and KDE](http://firsttimeprogrammer.blogspot.com/2015/01/how-to-estimate-probability-density.html) shows how to estimate a probability density function from sample data with Python, on a blog of statistics and machine-learning experiments in Python, R, and Java. The [Summary of univariate distribution including pdf methods](https://www.johndcook.com/blog/distributions_scipy/) is a set of notes on probability distribution functions in Python using SciPy, useful as a reference once the first estimate works.
 
 ## Kernel Density Estimation
 
@@ -42,4 +42,4 @@ After the videos, the written references compare and apply the methods. Jake Van
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- This tutorial. This address no longer opens: https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28
+- This tutorial. This address no longer opens: https://web.archive.org/web/20260506052309/https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28

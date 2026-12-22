@@ -8,7 +8,7 @@ CI is the first gate before packages and containers enter the stack.
 
 The same notes are in [Continuous Integration](../devops/full-stack-and-ops/continuous-integration.md).
 
-The two hosted services here differ mostly in pitch. [Travis](https://travis-ci.org/) presents Travis CI as the most simple and flexible CI/CD tool for continuous integration and delivery. [Circle CI](https://circleci.com/) promises to deliver production-ready software at AI speed, validating, testing, and shipping every change with automation. GitHub Actions is the third option, and [poetry black pytest](https://medium.com/@vanflymen/blazing-fast-ci-with-github-actions-poetry-black-and-pytest-9e74299dd4a5) builds blazing fast CI with it, starting from a blank Django project.
+The two hosted services here differ mostly in pitch. [Travis](https://www.travis-ci.com/) presents Travis CI as the most simple and flexible CI/CD tool for continuous integration and delivery. [Circle CI](https://circleci.com/) promises to deliver production-ready software at AI speed, validating, testing, and shipping every change with automation. GitHub Actions is the third option, and [poetry black pytest](https://medium.com/@vanflymen/blazing-fast-ci-with-github-actions-poetry-black-and-pytest-9e74299dd4a5) builds blazing fast CI with it, starting from a blank Django project.
 
 ## Package repositories
 
@@ -134,7 +134,7 @@ StatsD is a daemon for easy but powerful stats aggregation, and its Python examp
 
 Metrics need a picture. Plotly is the visualization note on this shelf.
 
-[How to use Plotly in Python](https://plot.ly/python/ipython-notebook-tutorial/) is the Jupyter notebook tutorial on how to install, run, and use Jupyter for interactive plotting, data analysis, and publishing code.
+[How to use Plotly in Python](https://plotly.com/python/ipython-notebook-tutorial/) is the Jupyter notebook tutorial on how to install, run, and use Jupyter for interactive plotting, data analysis, and publishing code.
 
 Plotly for Jupyter Lab:
 
@@ -157,9 +157,9 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - Containerize your ds environment using docker compose. This address no longer opens: https://towardsdatascience.com/containerize-your-whole-data-science-environment-or-anything-you-want-with-docker-compose-e962b8ce8ce5
-- Step by step tut. This address no longer opens: https://codelabs.developers.google.com/codelabs/cloud-kubeflow-e2e-gis/index.html?index=..%2F..index#0
+- Step by step tut. This address no longer opens: https://web.archive.org/web/20190330195417/https://codelabs.developers.google.com/codelabs/cloud-kubeflow-e2e-gis/index.html?index=..%2F..index
 - endtoend tut. This address no longer opens: https://journal.arrikto.com/an-end-to-end-ml-pipeline-on-prem-notebooks-kubeflow-pipelines-on-the-new-minikf-ee618b7dc7de
-- KF + Seldon on ec2. This address no longer opens: https://docs.seldon.io/projects/seldon-core/en/latest/examples/kubeflow_seldon_e2e_pipeline.html
+- KF + Seldon on ec2. This address no longer opens: https://web.archive.org/web/20240417175403/https://docs.seldon.io/projects/seldon-core/en/latest/examples/kubeflow_seldon_e2e_pipeline.html
 - A better airflow? This address no longer opens: http://airflow
 - Redis plus spacy. This address no longer opens: https://towardsdatascience.com/spacy-redis-magic-60f25c21303d
 - Venn for python. This address no longer opens: http://ow-to-create-and-customize-venn-diagrams-in-python-263555527305

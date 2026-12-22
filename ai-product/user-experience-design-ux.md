@@ -10,7 +10,7 @@ Rules are a start, but the field keeps writing. [**UX planet**](https://uxplanet
 
  <figure><img src="../.gitbook/assets/gimg-4ec042ee0db4.png" alt=""><figcaption><p>UX planet</p><p>Credit: <a href="https://lh3.googleusercontent.com/fwbgHcd5adh6QKydJDfTfZz83HCsexCsGqgDJ9toSqxSdiK0pfC6ACGIdEDCSaCaT8UtqddUQ8A139UxGz2QRJ0-NxdnG7zBrclz3RKvNlkn27HrmmZcENl3oRyoifPX8TnnIAlG">copied from the original hosted image</a>.</p></figcaption></figure>
 
-Beyond UX alone, the same reading extends to experience and interface design. [**Invision blog**](https://www.invisionapp.com/inside-design/) **- blog posts and best practices about UX, XD, UI**, shown in the two screenshots below.
+Beyond UX alone, the same reading extends to experience and interface design. [**Invision blog**](https://web.archive.org/web/20241223142843/https://www.invisionapp.com/inside-design/) **- blog posts and best practices about UX, XD, UI**, shown in the two screenshots below.
 
  <figure><img src="../.gitbook/assets/gimg-b330f9a7b4c4.png" alt=""><figcaption><p>Invision blog</p><p>Credit: <a href="https://lh5.googleusercontent.com/8405At2oPxM6idJthi64DEwQJQWmihJE9mleZ8BrxQ5lzNkupD8g5cIAikjMjHkfq_mZYv9zFPk_9901noCzp_CpudHTE3AyoVwyLKBAJHTMHiw69i-egVv-isPzuXhbsvmeQ9Qz">copied from the original hosted image</a>.</p></figcaption></figure>
 

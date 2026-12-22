@@ -43,7 +43,7 @@ Two terms get confused often enough to need their own links. [Variation vs varia
 
 ### More on Statistics
 
-After the introductions, the same concepts come back in plain English as a Data Science Central series, in three parts. The first is [25 concepts](https://www.datasciencecentral.com/profiles/blogs/25-statistical-concepts-explained-in-simple-english-part-2), then (part 2) [29 more concepts](https://www.datasciencecentral.com/profiles/blogs/29-statistical-concepts-explained-in-simple-english-part-1), then (part1) & [part 3](https://www.datasciencecentral.com/profiles/blogs/29-statistical-concepts-explained-in-simple-english-part-2?fbclid=IwAR0VQFeBaJsm3ouEf7sV5WAupE1cI3PXhzWe9-lUYkZ_XCCF72_3r8w5hrI).
+After the introductions, the same concepts come back in plain English as a Data Science Central series, in three parts. The first is [25 concepts](https://web.archive.org/web/20210731101216/https://www.datasciencecentral.com/profiles/blogs/25-statistical-concepts-explained-in-simple-english-part-2), then (part 2) [29 more concepts](https://web.archive.org/web/20211022135755/https://www.datasciencecentral.com/profiles/blogs/29-statistical-concepts-explained-in-simple-english-part-1), then (part1) & [part 3](https://www.datasciencecentral.com/profiles/blogs/29-statistical-concepts-explained-in-simple-english-part-2?fbclid=IwAR0VQFeBaJsm3ouEf7sV5WAupE1cI3PXhzWe9-lUYkZ_XCCF72_3r8w5hrI).
 
 ### STATISTICAL SAMPLING AND RESAMPLING
 
@@ -53,7 +53,7 @@ The same notes are in [TRAIN / TEST / CROSS VALIDATION](datasets.md#train--test-
 
 MachineLearningMastery's "A Gentle Introduction to Statistical Sampling and Resampling" answers [What is? Method for sampling/resampling, and sampling errors explained.](https://machinelearningmastery.com/statistical-sampling-and-resampling/)
 
-Another great course on probability, distribution types, conditional, joint, chain, etc. [http://legacydirs.umiacs.umd.edu/~jbg/teaching/INST_414/](http://legacydirs.umiacs.umd.edu/~jbg/teaching/INST_414/)
+Another great course on probability, distribution types, conditional, joint, chain, etc. [http://users.umiacs.umd.edu/~ying/teaching/INST_414/](http://users.umiacs.umd.edu/~ying/teaching/INST_414/)
 
 ### Wiki
 
@@ -78,5 +78,5 @@ Some [calculations](https://www.mathsisfun.com/data/probability.html) to get you
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- A great resource for proba/bayes/b-networks/etc (adam bali). This address no longer opens: https://metacademy.org/graphs/concepts/bayesian_networks#focus=i9mo2e09&mode=learn
+- A great resource for proba/bayes/b-networks/etc (adam bali). This address no longer opens: https://web.archive.org/web/20240625120555/https://metacademy.org/graphs/concepts/bayesian_networks
 - What are confidence intervals? This address no longer opens: https://towardsdatascience.com/a-very-friendly-introduction-to-confidence-intervals-9add126e714

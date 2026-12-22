@@ -4,25 +4,25 @@ A deep learning idea only becomes a trained model once it is written in a librar
 
 ## PYTORCH
 
-The first framework stack is PyTorch, and the path into it runs from a book to a course to the official tutorials. It starts with Deep learning with pytorch, the book, whose address is kept at the end of the page. The course that follows it is Yann LeCun's NYU Deep Learning Spring 2020, a Pytorch DL course whose repository is the [git](https://github.com/Atcold/pytorch-Deep-Learning) link.
+The first framework stack is PyTorch, and the path into it runs from a book to a course to the official tutorials. It starts with Deep learning with pytorch, the book, whose address is kept at the end of the page. The course that follows it is Yann LeCun's NYU Deep Learning Spring 2020, a Pytorch DL course whose repository is the [git](https://web.archive.org/web/20230801072950/https://github.com/Atcold/pytorch-Deep-Learning) link.
 
-After the book and the course comes Pytorch Official. [Tutorials](https://pytorch.org/tutorials/) is the welcome page of the PyTorch tutorials documentation, the index for everything below.
+After the book and the course comes Pytorch Official. [Tutorials](https://docs.pytorch.org/tutorials/) is the welcome page of the PyTorch tutorials documentation, the index for everything below.
 
  <figure><img src="../.gitbook/assets/image (44).png" alt=""><figcaption><p>Tutorials</p></figcaption></figure>
 
-From that index, [Learning with examples](https://pytorch.org/tutorials/beginner/pytorch_with_examples.html) is Learning PyTorch with Examples. The beginner sequence then goes step by step, and here the order is the point:
+From that index, [Learning with examples](https://docs.pytorch.org/tutorials/beginner/pytorch_with_examples.html) is Learning PyTorch with Examples. The beginner sequence then goes step by step, and here the order is the point:
 
-1. [Learn the Basics](https://pytorch.org/tutorials/beginner/basics/intro.html) is the entry page of the sequence.
-2. [Quickstart](https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html) is the short end-to-end run.
-3. [Tensors](https://pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html) covers the basic data structure.
-4. [Datasets & DataLoaders](https://pytorch.org/tutorials/beginner/basics/data_tutorial.html) covers loading data.
-5. [Transforms](https://pytorch.org/tutorials/beginner/basics/transforms_tutorial.html) covers preparing it.
-6. [Build Model](https://pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html) is Build the Neural Network.
-7. [Autograd](https://pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html) is Automatic Differentiation with torch.autograd.
-8. [Optimization](https://pytorch.org/tutorials/beginner/basics/optimization_tutorial.html) is Optimizing Model Parameters.
-9. [Save & Load Model](https://pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html) is Save and Load the Model.
+1. [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) is the entry page of the sequence.
+2. [Quickstart](https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html) is the short end-to-end run.
+3. [Tensors](https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html) covers the basic data structure.
+4. [Datasets & DataLoaders](https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html) covers loading data.
+5. [Transforms](https://docs.pytorch.org/tutorials/beginner/basics/transforms_tutorial.html) covers preparing it.
+6. [Build Model](https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html) is Build the Neural Network.
+7. [Autograd](https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html) is Automatic Differentiation with torch.autograd.
+8. [Optimization](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html) is Optimizing Model Parameters.
+9. [Save & Load Model](https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html) is Save and Load the Model.
 
-If that sequence is too slow, the [60 minute blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) is Deep Learning with PyTorch: A 60 Minute Blitz. For video, the Introduction to PyTorch [youtube series](https://pytorch.org/tutorials/beginner/introyt.html) is marked (good).
+If that sequence is too slow, the [60 minute blitz](https://docs.pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) is Deep Learning with PyTorch: A 60 Minute Blitz. For video, the Introduction to PyTorch [youtube series](https://docs.pytorch.org/tutorials/beginner/introyt.html) is marked (good).
 
 ## FAST.AI
 
@@ -52,7 +52,7 @@ When accuracy over all classes is not enough, [Custom metrics (precision recall)
 
 Batch size matters even more once training spreads across several GPUs, and this part is multi-GPU training in Keras, including batch size and the last-batch pitfall.
 
-The starting constraint comes from the paper on SGD in the small-batch regime, where a fraction of the training data, say 32 to 512 points, is sampled to approximate the gradient: [When using SGD only batches between 32-512 are adequate, more can lead to lower performance, less will lead to slow training times.](https://arxiv.org/pdf/1609.04836.pdf) Note: probably doesn't reflect on adam, is there a reference?
+The starting constraint comes from the paper on SGD in the small-batch regime, where a fraction of the training data, say 32 to 512 points, is sampled to approximate the gradient: [When using SGD only batches between 32-512 are adequate, more can lead to lower performance, less will lead to slow training times.](https://arxiv.org/pdf/1609.04836) Note: probably doesn't reflect on adam, is there a reference?
 
 The code itself is short. [Parallel gpu-code for keras. Its a one liner, but remember to scale batches by the amount of GPU used in order to see a (non linear) scaability in training time.](https://datascience.stackexchange.com/questions/23895/multi-gpu-in-keras) The question behind it is how to partition training across, say, the 8 GPUs of an Amazon ec2 instance.
 
@@ -80,7 +80,7 @@ Jason Brownlee's guide to word embedding layers explains why dense word represen
 
 To compare the two families of vectors, [Fasttext - comparison of key feature against word2vec](https://www.quora.com/What-is-the-main-difference-between-word2vec-and-fastText) asks what the main difference between word2vec and fastText is, and the [Fasttext paper](https://arxiv.org/abs/1607.01759) is Bag of Tricks for Efficient Text Classification.
 
-The classification examples follow. [Multiclass classification using word2vec/glove + code](https://github.com/dennybritz/cnn-text-classification-tf/issues/69) is an issue on Denny Britz's CNN text classification repo that extends the code to multiclass classification with pre-trained word2vec and GloVe. [word2vec/doc2vec/tfidf code in python for text classification](https://github.com/davidsbatista/text-classification/blob/master/train_classifiers.py) is an example of training supervised classifiers for multi-label text classification using sklearn pipelines. [Lda & word2vec](https://www.kaggle.com/vukglisovic/classification-combining-lda-and-word2vec) is a Kaggle notebook combining LDA and Word2Vec on the Spooky Author Identification data. [Text classification with word2vec](http://nadbordrozd.github.io/blog/2016/05/20/text-classification-with-word2vec/) is the DS lore post on the same idea.
+The classification examples follow. [Multiclass classification using word2vec/glove + code](https://github.com/dennybritz/cnn-text-classification-tf/issues/69) is an issue on Denny Britz's CNN text classification repo that extends the code to multiclass classification with pre-trained word2vec and GloVe. [word2vec/doc2vec/tfidf code in python for text classification](https://github.com/davidsbatista/text-classification/blob/master/train_classifiers.py) is an example of training supervised classifiers for multi-label text classification using sklearn pipelines. [Lda & word2vec](https://www.kaggle.com/code/vukglisovic/classification-combining-lda-and-word2vec) is a Kaggle notebook combining LDA and Word2Vec on the Spooky Author Identification data. [Text classification with word2vec](http://nadbordrozd.github.io/blog/2016/05/20/text-classification-with-word2vec/) is the DS lore post on the same idea.
 
 For training the vectors yourself, [Gensim word2vec](https://radimrehurek.com/gensim/models/word2vec.html) is the model page of Gensim, topic modelling for humans, and [another one](http://kavita-ganesan.com/gensim-word2vec-tutorial-starter-code/) is Kavita Ganesan's end-to-end Gensim Word2Vec tutorial, with working code and a dataset.
 
@@ -111,7 +111,7 @@ The link for the embedding note above, Word embedding using keras, continuous BO
 
 None of the Keras or TensorFlow code above uses a GPU until the driver stack is in place, so this section is install notes for TensorFlow, CUDA, and cuDNN.
 
-The starting point is [Install TF](https://www.tensorflow.org/install/install_linux#NVIDIARequirements), TensorFlow's page to install TensorFlow with pip. Programs often demand one exact CUDA version as a dependency, which is the problem in [Install cuda on ubuntu](https://devtalk.nvidia.com/default/topic/1030495/cuda-setup-and-installation/install-a-specific-cuda-version-for-ubuntu-16-04/), an NVIDIA forum thread about installing a specific cuda version for ubuntu 16.04. The [official linux](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/) guide has the installation instructions for the CUDA Toolkit on Linux. If the wrong version is already on the machine, [Replace cuda version](https://askubuntu.com/questions/959835/how-to-remove-cuda-9-0-and-install-cuda-8-0-instead) is how to remove cuda-9.0 and install cuda-8.0 instead, after cuda-9.0 turned out not to be compatible with TensorFlow yet. [Cuda 9 download](https://developer.nvidia.com/cuda-90-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1704&target_type=runfilelocal) is the archive to get CUDA Toolkit 9.0 for Windows, Linux, and Mac OSX.
+The starting point is [Install TF](https://web.archive.org/web/20180913173442/https://www.tensorflow.org/install/install_linux), TensorFlow's page to install TensorFlow with pip. Programs often demand one exact CUDA version as a dependency, which is the problem in [Install cuda on ubuntu](https://forums.developer.nvidia.com/t/install-a-specific-cuda-version-for-ubuntu-16-04/58648), an NVIDIA forum thread about installing a specific cuda version for ubuntu 16.04. The [official linux](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/) guide has the installation instructions for the CUDA Toolkit on Linux. If the wrong version is already on the machine, [Replace cuda version](https://askubuntu.com/questions/959835/how-to-remove-cuda-9-0-and-install-cuda-8-0-instead) is how to remove cuda-9.0 and install cuda-8.0 instead, after cuda-9.0 turned out not to be compatible with TensorFlow yet. [Cuda 9 download](https://developer.nvidia.com/cuda-90-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1704&target_type=runfilelocal) is the archive to get CUDA Toolkit 9.0 for Windows, Linux, and Mac OSX.
 
 cuDNN sits on top of CUDA. [Install cudnn](https://askubuntu.com/questions/1033489/the-easy-way-install-nvidia-drivers-cuda-cudnn-and-tensorflow-gpu-on-ubuntu-1) and [Installing everything easily](https://askubuntu.com/questions/1033489/the-easy-way-install-nvidia-drivers-cuda-cudnn-and-tensorflow-gpu-on-ubuntu-1) are the same answer, the easy way to install Nvidia drivers, CUDA, CUDNN and Tensorflow GPU on Ubuntu 18.04. When nvidia-smi then [Failed](https://stackoverflow.com/questions/43022843/nvidia-nvml-driver-library-version-mismatch) to initialize NVML: Driver/library version mismatch, that thread is where the fix is discussed.
 
@@ -122,7 +122,7 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - The book. This address no longer opens: https://pytorch.org/assets/deep-learning/Deep-Learning-with-PyTorch.pdf
-- Pytorch DL course. This address no longer opens: https://atcold.github.io/pytorch-Deep-Learning/
+- Pytorch DL course. This address no longer opens: https://web.archive.org/web/20230717133924/https://atcold.github.io/pytorch-Deep-Learning/
 - Stateful LSTM. This address no longer opens: https://github.com/fchollet/keras/blob/master/examples/stateful_lstm.py
 - CONV LSTM. This address no longer opens: https://github.com/fchollet/keras/blob/master/examples/conv_lstm.py
-- MNIST example. This address no longer opens: https://github.com/fchollet/keras/blob/master/examples/mnist_mlp.py
+- MNIST example. This address no longer opens: https://web.archive.org/web/20170601202719/https://github.com/fchollet/keras/blob/master/examples/mnist_mlp.py

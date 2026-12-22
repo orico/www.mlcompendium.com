@@ -53,7 +53,7 @@ The last post in the run explains why weak models are worth combining at all. [S
 
 Weak and strong learners are tools from computational learning theory and provide the basis for the development of the boosting class of ensemble methods.
 
-Most practical ensembles are built from trees. Himanshi Singh's tree-based algorithms tutorial covers decision trees, random forest, ensemble methods, and their implementation in R & python: [Vidhya on trees, bagging boosting, gbm, xgb](https://www.analyticsvidhya.com/blog/2016/04/complete-tutorial-tree-based-modeling-scratch-in-python/#three). For speed, [Parallel grad boost treest](http://zhanpengfang.github.io/418home.html) is the Parallel Gradient Boosting Decision Trees project. Aishwarya Singh's guide to ensemble learning techniques, from simple methods to bagging and boosting and the key algorithms, is [A comprehensive guide to ensembles read!](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/), with this outline:
+Most practical ensembles are built from trees. Himanshi Singh's tree-based algorithms tutorial covers decision trees, random forest, ensemble methods, and their implementation in R & python: [Vidhya on trees, bagging boosting, gbm, xgb](https://web.archive.org/web/20191220210041/https://www.analyticsvidhya.com/blog/2016/04/complete-tutorial-tree-based-modeling-scratch-in-python/). For speed, [Parallel grad boost treest](http://zhanpengfang.github.io/418home.html) is the Parallel Gradient Boosting Decision Trees project. Aishwarya Singh's guide to ensemble learning techniques, from simple methods to bagging and boosting and the key algorithms, is [A comprehensive guide to ensembles read!](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/), with this outline:
 
  1. Basic Ensemble Techniques
  2. 2.1 Max Voting
@@ -157,10 +157,10 @@ XGBoost is not the last word in gradient boosting. CatBoost is based on gradient
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Kaggle ensemble guide. This address no longer opens: https://mlwave.com/kaggle-ensembling-guide/
-- What is XGBOOST?. This address no longer opens: http://homes.cs.washington.edu/~tqchen/2016/03/10/story-and-lessons-behind-the-evolution-of-xgboost.html
+- Kaggle ensemble guide. This address no longer opens: https://web.archive.org/web/20210924023432/https://mlwave.com/kaggle-ensembling-guide/
+- What is XGBOOST?. This address no longer opens: https://web.archive.org/web/20200722051800/https://homes.cs.washington.edu/~tqchen/2016/03/10/story-and-lessons-behind-the-evolution-of-xgboost.html
 - How to use XGB tutorial on medium (comparison to GBC). This address no longer opens: https://towardsdatascience.com/boosting-algorithm-xgboost-4d9ec0207d
-- Parameters for weka mlr class.xgboost. This address no longer opens: http://weka.8497.n7.nabble.com/XGBoost-in-Weka-through-R-or-Python-td40282.html
-- Special case of random forest using XGBOOST. This address no longer opens: https://github.com/dmlc/xgboost/blob/master/R-package/vignettes/discoverYourData.Rmd#special-note-what-about-random-forests
+- Parameters for weka mlr class.xgboost. This address no longer opens: https://web.archive.org/web/20181004085449/http://weka.8497.n7.nabble.com:80/XGBoost-in-Weka-through-R-or-Python-td40282.html
+- Special case of random forest using XGBOOST. This address no longer opens: https://web.archive.org/web/20230307165605/https://github.com/dmlc/xgboost/blob/master/R-package/vignettes/discoverYourData.Rmd
 - Good XGB vs GBC tutorial. This address no longer opens: https://towardsdatascience.com/boosting-algorithm-xgboost-4d9ec0207d
 - use it here is why. This address no longer opens: https://towardsdatascience.com/you-should-use-catboost-heres-why-72f124dcdad7

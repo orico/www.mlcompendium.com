@@ -24,7 +24,7 @@ NEAT implements the idea that it is most effective to start evolution with small
 
 That way, just as organisms in nature increased in complexity since the first cell, so do neural networks in NEAT.
 
-This process of continual elaboration allows finding highly sophisticated and complex neural networks. For a longer read on the same method, see [A great article about NEAT](http://hunterheidenreich.com/blog/neuroevolution-of-augmenting-topologies/).
+This process of continual elaboration allows finding highly sophisticated and complex neural networks. For a longer read on the same method, see [A great article about NEAT](https://hunterheidenreich.com/posts/neuroevolution-of-augmenting-topologies/).
 
 HYPER-NEAT
 
@@ -68,4 +68,4 @@ These links and images no longer work. The original wording is kept here. A same
 - Towards Data Science: self-organizing-maps-1b7d2a84e065. This address no longer opens: https://towardsdatascience.com/self-organizing-maps-1b7d2a84e065
 - Towards Data Science: self-organizing-maps-ff5853a118d4. This address no longer opens: https://towardsdatascience.com/self-organizing-maps-ff5853a118d4
 - Step by step with examples, calculations. This address no longer opens: https://mc.ai/self-organizing-mapsom/
-- HyperNEAT. This address no longer opens: http://eplex.cs.ucf.edu/hyperNEATpage/
+- HyperNEAT. This address no longer opens: https://web.archive.org/web/20231123053452/http://eplex.cs.ucf.edu/hyperNEATpage/

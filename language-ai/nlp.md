@@ -8,7 +8,7 @@ spaCy is the default starting point, so the first links are how to use it, how t
 
 The same notes are in [Named Entity Recognition (NER)](named-entity-recognition-ner.md) and [Swiss army knife libraries](foundation-nlp.md#swiss-army-knife-libraries).
 
-[Vidhaya on spacy vs ner](https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-%E2%80%8Bin-python/) — tutorial + code on how to use spacy for pos, dep, ner, compared to nltk/corenlp (sner etc). The results reflect a global score not specific to LOC for example. For a structured path, the [spaCy course](https://course.spacy.io/) is "Advanced NLP with spaCy", a free online course. Once the pipeline works, SPACY OPTIMIZATION — [LP using CYTHON and SPACY.](https://medium.com/huggingface/100-times-faster-natural-language-processing-in-python-ee32033bdced) is Thomas Wolf's "100 Times Faster Natural Language Processing in Python".
+[Vidhaya on spacy vs ner](https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-%E2%80%8Bin-python/) — tutorial + code on how to use spacy for pos, dep, ner, compared to nltk/corenlp (sner etc). The results reflect a global score not specific to LOC for example. For a structured path, the [spaCy course](https://course.spacy.io/en/) is "Advanced NLP with spaCy", a free online course. Once the pipeline works, SPACY OPTIMIZATION — [LP using CYTHON and SPACY.](https://medium.com/huggingface/100-times-faster-natural-language-processing-in-python-ee32033bdced) is Thomas Wolf's "100 Times Faster Natural Language Processing in Python".
 
 ### NLP Libraries
 
@@ -18,7 +18,7 @@ For deep learning, "Deep Learning for NLP: SpaCy vs PyTorch vs AllenNLP" on Luck
 
 ### NLP DATASETS
 
-A library needs data, and a few collections gather most of it. [The bid bad](https://datasets.quantumstat.com/) is the big NLP dataset database, and the 600 [medium](https://medium.com/towards-artificial-intelligence/600-nlp-datasets-and-glory-4b0080bf5ab) post, "600 NLP Datasets and Glory", is the newsletter update on the current state of that Big Bad NLP Database. For many languages at once, [Amazon 51 Language datasets for NLU](https://www.amazon.science/blog/amazon-releases-51-language-dataset-for-language-understanding) is the MASSIVE dataset, released with the Massively Multilingual NLU (MMNLU-22) competition and workshop to help researchers scale natural-language-understanding technology to every language on Earth.
+A library needs data, and a few collections gather most of it. [The bid bad](https://web.archive.org/web/20260923173510/https://datasets.quantumstat.com/) is the big NLP dataset database, and the 600 [medium](https://medium.com/towards-artificial-intelligence/600-nlp-datasets-and-glory-4b0080bf5ab) post, "600 NLP Datasets and Glory", is the newsletter update on the current state of that Big Bad NLP Database. For many languages at once, [Amazon 51 Language datasets for NLU](https://www.amazon.science/blog/amazon-releases-51-language-dataset-for-language-understanding) is the MASSIVE dataset, released with the Massively Multilingual NLU (MMNLU-22) competition and workshop to help researchers scale natural-language-understanding technology to every language on Earth.
 
 ### NLP embedding repositories
 
@@ -34,5 +34,5 @@ The same notes are in [Embedding](../deep-learning/representations.md).
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- nltk vs spacy This address no longer opens: https://blog.thedataincubator.com/2016/04/nltk-vs-spacy-natural-language-processing-in-python/
+- nltk vs spacy This address no longer opens: https://web.archive.org/web/20210514232450/https://blog.thedataincubator.com/2016/04/nltk-vs-spacy-natural-language-processing-in-python/
 - Has all the known libraries. This address now points to an unrelated site: https://nlpforhackers.io/libraries/

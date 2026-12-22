@@ -4,7 +4,7 @@ Before reading any NLP leaderboard, it is worth asking whether the gains survive
 
 The same notes are in [A metric learning reality check](../evals/evaluation-metrics.md#a-metric-learning-reality-check).
 
-The tool behind the comparison is [A powerful benchmark](https://github.com/KevinMusgrave/powerful-benchmarker), a library for ML benchmarking. The argument itself is the [paper](https://arxiv.org/pdf/2003.08505.pdf), "A Metric Learning Reality Check", and the [medium](https://medium.com/@tkm45/updates-to-a-metric-learning-reality-check-730b6914dfe7) post carries the updates to it — together they show that normalizing data sets allows us to see that there wasn't any advancement in terms of metrics in many NLP algorithms.
+The tool behind the comparison is [A powerful benchmark](https://github.com/KevinMusgrave/powerful-benchmarker), a library for ML benchmarking. The argument itself is the [paper](https://arxiv.org/pdf/2003.08505), "A Metric Learning Reality Check", and the [medium](https://medium.com/@tkm45/updates-to-a-metric-learning-reality-check-730b6914dfe7) post carries the updates to it — together they show that normalizing data sets allows us to see that there wasn't any advancement in terms of metrics in many NLP algorithms.
 
 ## Deprecated links
 

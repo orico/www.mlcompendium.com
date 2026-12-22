@@ -10,11 +10,11 @@ The problem is best understood through people who had to solve it. [Analytics Vi
 
 ## Datasets
 
-An algorithm is only as convincing as the names it was tested on. The largest is the [first and last name dataset](https://github.com/philipperemy/name-dataset), philipperemy/name-dataset, the Python library for names built from facebook 533M records, by philippe remy. The data.world open data community keeps [data.world name datasets](https://data.world/datasets/names), and FiveThirtyEight's Most Common Name Dataset is on [Kaggle](https://www.kaggle.com/datasets/fivethirtyeight/fivethirtyeight-most-common-name-dataset).
+An algorithm is only as convincing as the names it was tested on. The largest is the [first and last name dataset](https://github.com/philipperemy/name-dataset), philipperemy/name-dataset, the Python library for names built from facebook 533M records, by philippe remy. The data.world open data community keeps [data.world name datasets](https://web.archive.org/web/20240914134529/https://data.world/datasets/names), and FiveThirtyEight's Most Common Name Dataset is on [Kaggle](https://www.kaggle.com/datasets/fivethirtyeight/fivethirtyeight-most-common-name-dataset).
 
 <figure><img src="../.gitbook/assets/image (32).png" alt=""><figcaption><p>Kaggle name datasets by fivethirtyeight.</p></figcaption></figure>
 
-The figure shows those FiveThirtyEight name datasets as they appear on Kaggle. When gender is the attribute to predict or control for, the UCI Machine Learning Repository has the [gender by name dataset](https://archive.ics.uci.edu/ml/datasets/Gender+by+Name). For evaluation across cultures, the [paper](http://www.lrec-conf.org/proceedings/lrec2008/pdf/291_paper.pdf) — a ground truth dataset for matching coltural diverse romanized person names.
+The figure shows those FiveThirtyEight name datasets as they appear on Kaggle. When gender is the attribute to predict or control for, the UCI Machine Learning Repository has the [gender by name dataset](https://archive.ics.uci.edu/dataset/591/gender+by+name). For evaluation across cultures, the [paper](http://www.lrec-conf.org/proceedings/lrec2008/pdf/291_paper.pdf) — a ground truth dataset for matching coltural diverse romanized person names.
 
 ## Tools
 

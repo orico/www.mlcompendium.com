@@ -21,4 +21,4 @@ Once agents run in production, they change the systems and teams around them. Tw
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- AgentOps - Build your next agent with evals, observability, and replays. This address no longer opens: https://app.agentops.ai/start
+- AgentOps - Build your next agent with evals, observability, and replays. This address no longer opens: https://web.archive.org/web/20240530023831/https://app.agentops.ai/start

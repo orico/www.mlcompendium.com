@@ -34,7 +34,7 @@ Note: this is probably applicable in other types of networks.
 
 The theory behind it is the Phd Thesis by Yarin, where he talks about uncertainty in Neural networks and using BNNs. he may have proved this thesis, but I did not read it. This blog post links to his full Phd; both are kept at the end of the page.
 
-Old note: The idea behind uncertainty is ([paper here](https://arxiv.org/pdf/1506.02142.pdf)) that in order to trust your network’s classification, you drop some of the neurons during prediction, you do this ~100 times and you average the results. Intuitively this will give you confidence in your classification and increase your classification accuracy, because only a partial part of your network participated in the classification, randomly, 100 times. Please note that Softmax doesn't give you certainty.
+Old note: The idea behind uncertainty is ([paper here](https://arxiv.org/pdf/1506.02142)) that in order to trust your network’s classification, you drop some of the neurons during prediction, you do this ~100 times and you average the results. Intuitively this will give you confidence in your classification and increase your classification accuracy, because only a partial part of your network participated in the classification, randomly, 100 times. Please note that Softmax doesn't give you certainty.
 
 A Medium post on prediction with drop out was noted here as well. In Keras, the [solution for keras](https://github.com/keras-team/keras/issues/9412) says to add trainable=true for every dropout layer and add another drop out at the end of the model. Thanks sam. The snippet from that thread:
 
@@ -54,7 +54,7 @@ model = keras.Model(inputs, outputs)“
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 - Towards Data Science: is-your-algorithm-confident-enough-1b20dfe2db08. This address no longer opens: https://towardsdatascience.com/is-your-algorithm-confident-enough-1b20dfe2db08
-- BNN. This address no longer opens: https://eng.uber.com/neural-networks-uncertainty-estimation/
-- Neural networks. This address no longer opens: https://eng.uber.com/neural-networks/
-- blog post. This address no longer opens: http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html
+- BNN. This address no longer opens: https://web.archive.org/web/20220703063355/https://eng.uber.com/neural-networks-uncertainty-estimation/
+- Neural networks. This address no longer opens: https://web.archive.org/web/20220703055104/https://eng.uber.com/neural-networks/
+- blog post. This address no longer opens: https://web.archive.org/web/20221205124333/http://mlg.eng.cam.ac.uk/yarin/blog_3d801aa532c1ce.html
 - Phd Thesis by Yarin. This address no longer opens: http://mlg.eng.cam.ac.uk/yarin/blog_2248.html?fref=gc&dti=999449923520287

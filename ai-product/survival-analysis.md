@@ -23,4 +23,4 @@ These links and images no longer work. The original wording is kept here. A same
 - **A good** introduction **for Survival Analysis**. This address no longer opens: http://www.stat.columbia.edu/~madigan/W2025/notes/survival.pdf
 - Intuition. This address no longer opens: https://towardsdatascience.com/survival-analysis-intuition-implementation-in-python-504fde4fcf8e
 - Survival Analysis: Leveraging Deep Learning for Time-to-Event Forecasting Part I & II. This address no longer opens: https://towardsdatascience.com/survival-analysis-predict-time-to-event-with-machine-learning-part-i-ba52f9ab9a46
-- Deep Learning for Survival Analysis Authors: Laura Löschmann, Daria Smorodina. This address no longer opens: https://humboldt-wi.github.io/blog/research/information_systems_1920/group2_survivalanalysis/
+- Deep Learning for Survival Analysis Authors: Laura Löschmann, Daria Smorodina. This address no longer opens: https://web.archive.org/web/20240914100537/https://humboldt-wi.github.io/blog/research/information_systems_1920/group2_survivalanalysis/

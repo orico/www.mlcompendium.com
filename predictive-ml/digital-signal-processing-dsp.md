@@ -18,5 +18,5 @@ The same time-series thinking carries over to sensors. [Mastery on Human activit
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Librosa. This address no longer opens: https://librosa.org/doc/latest/core.html#time-domain-processing
-- Beat detection (and temp). This address no longer opens: https://librosa.org/doc/latest/beat.html#beat
+- Librosa. This address no longer opens: https://web.archive.org/web/20260508004308/https://librosa.org/doc/latest/core.html
+- Beat detection (and temp). This address no longer opens: https://web.archive.org/web/20260429220300/https://librosa.org/doc/latest/beat.html

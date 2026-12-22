@@ -20,7 +20,7 @@ The NIST handbook's Box-Cox Normality Plot page explains why that matters, and o
 
 IMPORTANT:!! After a transformation (c), we need to measure the normality of the resulting transformation (d). One measure is to compute the correlation coefficient of a [normal probability plot](http://www.itl.nist.gov/div898/handbook/eda/section3/normprpl.htm) => (d). The correlation is computed between the vertical and horizontal axis variables of the probability plot and is a convenient measure of the linearity of the probability plot. In other words: the more linear the probability plot, the better a normal distribution fits the data!
 
-Minitab's guest post, How Could You Benefit from a Box-Cox Transformation?, is the [*NOTE: another useful link that explains it with figures, but i did not read it.](http://blog.minitab.com/blog/applying-statistics-in-quality-projects/how-could-you-benefit-from-a-box-cox-transformation)
+Minitab's guest post, How Could You Benefit from a Box-Cox Transformation?, is the [*NOTE: another useful link that explains it with figures, but i did not read it.](https://blog.minitab.com/en/blog/applying-statistics-in-quality-projects/how-could-you-benefit-from-a-box-cox-transformation)
 
 
 ## Guaranteed normality?
@@ -71,5 +71,5 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - here is a new one. This address no longer opens: https://towardsdatascience.com/box-cox-transformation-explained-51d745e34203
-- details here. This address no longer opens: http://shahramabyari.com/2015/12/21/data-preparation-for-predictive-modeling-resolving-skewness/
+- details here. This address no longer opens: https://web.archive.org/web/20171217230101/http://shahramabyari.com:80/2015/12/21/data-preparation-for-predictive-modeling-resolving-skewness/
 - What is chi-square and what is a null hypothesis, and how do we calculate observed vs expected and check if we can reject the null and get significant difference. This address no longer opens: https://medium.com/greyatom/goodness-of-fit-using-chi-square-be5bba375caf

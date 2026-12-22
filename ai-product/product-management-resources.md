@@ -10,7 +10,7 @@ A new product manager first needs to know what the job is and what good looks li
 
 [A living list of product management resources](https://artplusmarketing.com/a-living-list-of-product-management-resources-c5dddbff8b12) was the running list to start from; that address now returns the HackerNoon AI Image Gallery instead of the list, so treat it as a pointer to look for rather than a page to read.
 
-[Good Product Manager/Bad Product Manager](https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
+[Good Product Manager/Bad Product Manager](https://web.archive.org/web/20230330125417/https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
 
 Next to that old playbook sits a founder's counterweight: [Do Things that Don't Scale](http://paulgraham.com/ds.html) is Paul Graham's essay of that title.
 
@@ -26,7 +26,7 @@ Two longer reading lists extend this one. [https://medium.com/@sebastienphl/my-p
 
 For the step into the role itself, [https://medium.com/pminsider/preparing-for-pm-interviews-how-to-get-there-in-15-20-hours-193f6fcbf606](https://medium.com/pminsider/preparing-for-pm-interviews-how-to-get-there-in-15-20-hours-193f6fcbf606) is about preparing for PM interviews in 15-20 hours.
 
-The beginner list closes on the smallest version of the job: [Minimum Viable Product Manager](https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421).
+The beginner list closes on the smallest version of the job: [Minimum Viable Product Manager](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421).
 
 ## Outcomes
 
@@ -46,7 +46,7 @@ The metric does not have to come from intuition alone. [Using trees and logreg t
 
 A north star still needs a market that wants the product. These notes are product-market fit and the questions that show value.
 
-[Superhuman and surveys](https://firstround.com/review/how-superhuman-built-an-engine-to-find-product-market-fit/) is Superhuman founder and CEO Rahul Vohra walking through the framework his startup used to make product/market fit more actionable, including the survey and the four-step process that were key to measuring and optimizing it. What makes things work in a harder market is the question behind [pmf rather than sales](https://blog.betterplanning.co/whats-different-about-govtech-1e3e1fc25963).
+[Superhuman and surveys](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/) is Superhuman founder and CEO Rahul Vohra walking through the framework his startup used to make product/market fit more actionable, including the survey and the four-step process that were key to measuring and optimizing it. What makes things work in a harder market is the question behind [pmf rather than sales](https://blog.betterplanning.co/whats-different-about-govtech-1e3e1fc25963).
 
 Fit is also where teams fool themselves with activity. [Escaping the build trap](https://www.youtube.com/watch?v=DmJXpI7OJuY&feature=youtu.be) - designing features, doing more agile work without a brain is not a value for the client, using analytics can help us understand if a feature has value.
 
@@ -62,13 +62,13 @@ After fit, the advanced reading list goes deeper on research, decisions, and pri
 
 Research comes first. [https://medium.com/pminsider/usability-pro-tips-7b4eb2cc63c4](https://medium.com/pminsider/usability-pro-tips-7b4eb2cc63c4) is 10 usability testing pro-tips, written as the advice given to a colleague who asked for them. Asking better research questions is the next step, and its source is kept at the end of the page.
 
-The list then turns to the people doing the job. [https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6](https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is about managing and developing product managers.
+The list then turns to the people doing the job. [https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is about managing and developing product managers.
 
 [https://medium.com/product-manager-hq/product-managers-are-also-products-bfba0c19636d](https://medium.com/product-manager-hq/product-managers-are-also-products-bfba0c19636d) argues that product managers are also products.
 
-From people it moves to how they think. [https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b](https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is product management mental models for everyone.
+From people it moves to how they think. [https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is product management mental models for everyone.
 
-[https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is about making good decisions as a product manager.
+[https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is about making good decisions as a product manager.
 
 User stories, how? is the open question here; its source is kept at the end of the page.
 
@@ -88,7 +88,7 @@ Beside the named lists, these general notes cover prioritization, metrics, and p
 
 The first question is whether to build at all. [Root cause of failure](https://www.youtube.com/watch?v=9dccd8lihpQ) - "should we build this feature?" - is Marty Cagan's talk on the root causes of product failure at Mind the Product San Francisco.
 
-Answering that needs numbers. [Growth analysis, customer cohort, distribution analysis - mostly business stuff but aimed to explain how to use a lot of metrics to measure product market fit](https://tribecap.co/a-quantitative-approach-to-product-market-fit/) is Tribe Capital's overview of how they quantify product-market fit, the underpinnings of their underwriting framework.
+Answering that needs numbers. [Growth analysis, customer cohort, distribution analysis - mostly business stuff but aimed to explain how to use a lot of metrics to measure product market fit](https://tribecap.co/essays/a-quantitative-approach-to-product-market-fit) is Tribe Capital's overview of how they quantify product-market fit, the underpinnings of their underwriting framework.
 
 Numbers are not the whole story. [3 things to make your product great](http://paulbuchheit.blogspot.com/2010/02/if-your-product-is-great-it-doesnt-need.html) is the post "If your product is Great, it doesn't need to be Good.", written in response to the negative reactions to the iPad.
 
@@ -118,7 +118,7 @@ The same advanced-list sources come back with the author's own one-line takeaway
 
 User stories, how? stays an open question.
 
-[Long and complex theory about how to do good or bad decisions](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is the decisions essay, and [Modes of product management](https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is the mental-models one.
+[Long and complex theory about how to do good or bad decisions](https://web.archive.org/web/20250511135849/https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) is the decisions essay, and [Modes of product management](https://web.archive.org/web/20240606172040/https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b) is the mental-models one.
 
 Fit returns as well: [Achieve product market fit, a product that satisfies the market](https://www.forbes.com/sites/hayleyleibson/2018/01/18/how-to-achieve-product-market-fit/#237def48476b), 2. (the second source is kept at the end of the page).
 
@@ -126,17 +126,17 @@ On research, the takeaway is [Dont ask your users if they like it, let them say 
 
 Asking better research questions remains the companion skill.
 
-On people, [Managing pms](https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is the management essay again.
+On people, [Managing pms](https://web.archive.org/web/20230105161758/https://blackboxofpm.com/managing-and-developing-product-managers-2f9a3963fab6) is the management essay again.
 
 For a shared language, [Visual vocabulary for product building - lots of theory and figures](https://productlogic.org/2014/09/13/the-product-triangle-a-visual-vocabulary-for-product-building/) starts from the point that there is no formula product builders can apply to create thriving products.
 
-The last general note is the everyday metrics: [Dau, mau, stickiness, wau, wau stickiness, cac, etc](https://www.geckoboard.com/learn/kpi-examples/startup-kpis/dau-mau-ratio/), where the DAU/MAU ratio of daily to monthly active users shows how often people are using your product.
+The last general note is the everyday metrics: [Dau, mau, stickiness, wau, wau stickiness, cac, etc](https://www.geckoboard.com/resources/kpi-examples/dau-mau-ratio/), where the DAU/MAU ratio of daily to monthly active users shows how often people are using your product.
 
 ## Books
 
 The shelf ends with The Mom Test summaries, since user research is where most of the reading above leads.
 
-The mom test, summaries: [1](https://www.wilselby.com/2020/06/the-mom-test-summary-and-insights/) is Wil Selby's key takeaways from "The Mom Test" by Rob Fitzpatrick about Product Discovery and user research. [2](https://feelinspired.medium.com/things-i-learnt-the-mom-test-by-rob-fitzpatrick-9d9d58ce8098) is a reader's notes on why we check that what we are building truly makes customers' lives better. [3](https://www.slideshare.net/xamde/summary-of-the-mom-test) is a slide summary of 'The Mom Test' (v2 2013-11-05). [4](https://lifeclub.org/books/the-mom-test-rob-fitzpatrick-review-summary) is The Mom Test Summary, Review PDF. A fifth summary used to sit here and is kept at the end of the page.
+The mom test, summaries: [1](https://www.wilselby.com/2020/06/the-mom-test-summary-and-insights/) is Wil Selby's key takeaways from "The Mom Test" by Rob Fitzpatrick about Product Discovery and user research. [2](https://feelinspired.medium.com/things-i-learnt-the-mom-test-by-rob-fitzpatrick-9d9d58ce8098) is a reader's notes on why we check that what we are building truly makes customers' lives better. [3](https://www.slideshare.net/slideshow/summary-of-the-mom-test/26487589) is a slide summary of 'The Mom Test' (v2 2013-11-05). [4](https://lifeclub.org/books/the-mom-test-rob-fitzpatrick-review-summary) is The Mom Test Summary, Review PDF. A fifth summary used to sit here and is kept at the end of the page.
 
 ## Deprecated links
 
@@ -145,13 +145,13 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - https://vimeo.com/228831629, don't get stuck. This video is gone: https://vimeo.com/228831629
-- Which idea is better? Compare them. This address no longer opens: https://www.mindtheproduct.com/2017/10/critical-thinking-product-teams-teresa-torres/?utm_campaign=coschedule&utm_source=twitter&utm_medium=MindTheProduct&utm_content=Critical%20Thinking%20for%20Product%20Teams%20by%20Teresa%20Torres
+- Which idea is better? Compare them. This address no longer opens: https://web.archive.org/web/20191002101242/https://www.mindtheproduct.com/2017/10/critical-thinking-product-teams-teresa-torres/?utm_campaign=coschedule&utm_source=twitter&utm_medium=MindTheProduct&utm_content=Critical%20Thinking%20for%20Product%20Teams%20by%20Teresa%20Torres
 - Design docs for products. This address no longer opens: https://productcoalition.com/how-i-formulate-and-use-my-product-requirement-docs-c52692564d0e
 - User stories, how? This address no longer opens: https://productcoalition.com/anatomy-of-a-great-user-story-f56fb1b63e38
-- 2. This address no longer opens: https://a16z.com/2017/02/18/12-things-about-product-market-fit/
+- 2. This address no longer opens: https://web.archive.org/web/20211021052324/https://a16z.com/2017/02/18/12-things-about-product-market-fit/
 - Asking better research questions. This address no longer opens: https://productcoalition.com/how-to-ask-better-user-research-questions-a-guide-for-startup-product-managers-dc076c4004cb
 - The Three Jobs of Product Management. This address no longer opens: https://productcoalition.com/three-jobs-of-product-management-9e006f944bc7
 - https://productcoalition.com/product-management-interviews-68541a46da2b. This address no longer opens: https://productcoalition.com/product-management-interviews-68541a46da2b
 - https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb. This address no longer opens: https://productcoalition.com/the-best-product-management-podcasts-a7cfe0dffdbb
 - https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62. This address no longer opens: https://productcoalition.com/the-product-management-reading-essentials-90b537ffec62
-- 5. This address now points to an unrelated site: https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/
+- 5. This address now points to an unrelated site: https://web.archive.org/web/20250116202314/https://booksconcepts.com/the-mom-test-by-rob-fitzpatrick/

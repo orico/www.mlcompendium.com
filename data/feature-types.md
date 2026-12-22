@@ -8,7 +8,7 @@ The original Feature Types handout, a no permission doc, used to sit here; it no
 
 ## Variable types
 
-Before a column can be called discrete or continuous, it needs a measurement level. The [Variable types:](http://www.socialresearchmethods.net/kb/measlevl.php) note on levels of measurement is the reference for the three used here: nominal (weather), ordinal (order var 1,2,3), and interval (range).
+Before a column can be called discrete or continuous, it needs a measurement level. The [Variable types:](https://web.archive.org/web/20191226045637/http://socialresearchmethods.net:80/kb/measlevl.php) note on levels of measurement is the reference for the three used here: nominal (weather), ordinal (order var 1,2,3), and interval (range).
 
 ## Discrete
 
