@@ -24,7 +24,7 @@ Linear regression itself is marked TBC. Beyond it, most classifiers have a regre
 
 The same notes are in [CART TREES](decision-trees.md#cart-trees).
 
-SVR is regression based svm, with kernel only. [NNR](https://deeplearning4j.org/linear-regression)- regression based NN, one output node, points at the Eclipse Deeplearning4j project.
+SVR is regression based svm, with kernel only. [NNR](https://web.archive.org/web/20180721144808/https://deeplearning4j.org/linear-regression) (deprecated, found on archive)- regression based NN, one output node, points at the Eclipse Deeplearning4j project.
 
 Logistic regression is the odd one out, a regressor used to classify. [LOGREG](https://www.statisticssolutions.com/free-resources/directory-of-statistical-analyses/what-is-logistic-regression/) - Logistic regression - is used as a classification algo to describe data and to explain the relationship between one dependent binary variable and one or more nominal, ordinal, interval or ratio-level independent variables. Output is BINARY. I.e., If the likelihood of killing the bug is > 0.5 it is assumed dead, if it is < 0.5 it is assumed alive. It assumes a binary outcome, assumes no outliers, and assumes no intercorrelations among predictors (inputs?).
 

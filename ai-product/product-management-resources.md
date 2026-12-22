@@ -8,7 +8,7 @@ This list was compiled thanks to [Sefi Keller](https://www.linkedin.com/in/sefik
 
 A new product manager first needs to know what the job is and what good looks like, before outcomes and metrics.
 
-[A living list of product management resources](https://artplusmarketing.com/a-living-list-of-product-management-resources-c5dddbff8b12) was the running list to start from; that address now returns the HackerNoon AI Image Gallery instead of the list, so treat it as a pointer to look for rather than a page to read.
+A living list of product management resources (deprecated) was the running list to start from; that address now returns the HackerNoon AI Image Gallery instead of the list, so treat it as a pointer to look for rather than a page to read.
 
 [Good Product Manager/Bad Product Manager](https://a16z.com/2012/06/15/good-product-managerbad-product-manager/) is Ben Horowitz's training document, with his own warning that it was written 15 years ago and is probably not relevant for today's product managers; he keeps it as an example of a useful training document, where good product managers know the market, the product, the product line, and the competition extremely well and operate from a strong basis of knowledge.
 

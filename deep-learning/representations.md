@@ -49,7 +49,7 @@ Graphs and characters get the same treatment. Diff2vec - might be useful on soci
 
 EMOJIS
 
-Emojis are the next thing to embed, because they carry emotion in a single token. [Deepmoji](http://datadrivenjournalism.net/featured_projects/deepmoji_using_emojis_to_teach_ai_about_emotions) is the DeepMoji project page on DataDrivenJournalism, the data journalism learning community. [hugging face on emotions](https://medium.com/huggingface/understanding-emotions-from-keras-to-pytorch-3ccb61d5a983) is Thomas Wolf's "Understanding emotions — from Keras to pyTorch", from moving HuggingFace's emotion, sentiment, and sarcasm detection onto an NLP model from the MIT Media Lab. It shows:
+Emojis are the next thing to embed, because they carry emotion in a single token. Deepmoji (deprecated) is the DeepMoji project page on DataDrivenJournalism, the data journalism learning community. [hugging face on emotions](https://medium.com/huggingface/understanding-emotions-from-keras-to-pytorch-3ccb61d5a983) is Thomas Wolf's "Understanding emotions — from Keras to pyTorch", from moving HuggingFace's emotion, sentiment, and sarcasm detection onto an NLP model from the MIT Media Lab. It shows:
 
  1. how to make a custom pyTorch LSTM with custom activation functions,
  2. how the PackedSequence object works and is built,
