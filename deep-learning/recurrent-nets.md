@@ -25,7 +25,7 @@ To try such cells yourself, [RNNCELLS - recurrent shop](https://github.com/fariz
 
 Real sequences have different lengths, which is what masking handles. Masking for RNNs - the ideas is simple, we want to use variable length inputs, although rnns do use that, they require a fixed size input. So masking of 1’s and 0’s will help it understand the real size or where the information is in the input. Motivation: Padded inputs are going to contribute to our loss and we dont want that. [Source 1](https://www.quora.com/What-is-masking-in-a-recurrent-neural-network-RNN) is the question of what masking in a recurrent neural network is, and [source 2](https://r2rt.com/recurrent-neural-networks-in-tensorflow-iii-variable-length-sequences.html) is R2RT on variable length sequences in TensorFlow RNNs.
 
-Visual attention RNNS - Same idea as masking but on a window-based cnn. [Paper](https://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf) [found on archive](https://web.archive.org/web/20161204154038/http://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf/) is the recurrent models of visual attention paper.
+Visual attention RNNS - Same idea as masking but on a window-based cnn. [Paper](https://web.archive.org/web/20161204154038/http://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf/) (deprecated, found on archive) is the recurrent models of visual attention paper.
 
 ## BACK PROPAGATION
 

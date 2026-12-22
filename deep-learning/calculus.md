@@ -13,4 +13,4 @@ That one note is all the page holds for now. Help needed to make this page great
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Start here! This address no longer opens: http://parrt.cs.usfca.edu/doc/matrix-calculus/
+- Start here! This address no longer opens: http://parrt.cs.usfca.edu/doc/matrix-calculus/ [found on archive](https://web.archive.org/web/20250820204523/https://parrt.cs.usfca.edu/doc/matrix-calculus/)

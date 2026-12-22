@@ -31,7 +31,7 @@ Centrality answers which nodes matter most, and [5. Centrality algorithms](https
 - [5.1. The PageRank algorithm](https://neo4j.com/docs/graph-data-science/current/algorithms/page-rank/)
 - [5.2. The Betweenness Centrality algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/betweenness-centrality/)
 - [5.3. The Closeness Centrality algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/closeness-centrality/)
-- [5.4. The Degree Centrality algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/degree-centrality/) [found on archive](https://web.archive.org/web/20190414070737/https://neo4j.com/docs/graph-algorithms/current/algorithms/degree-centrality/)
+- [5.4. The Degree Centrality algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/degree-centrality/)
 
 ### Community detection algorithms
 
@@ -39,7 +39,7 @@ After the important nodes come the groups, and [6. Community detection algorithm
 
 - [6.1. The Louvain algorithm](https://neo4j.com/docs/graph-data-science/current/algorithms/louvain/)
 - [6.2. The Label Propagation algorithm](https://neo4j.com/docs/graph-data-science/current/algorithms/label-propagation/)
-- [6.3. The Connected Components algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/connected-components/) [found on archive](https://web.archive.org/web/20190402015145/https://neo4j.com/docs/graph-algorithms/current/algorithms/connected-components/)
+- [6.3. The Connected Components algorithm](https://neo4j.com/docs/graph-algorithms/current/algorithms/connected-components/)
 
 ### Experimental algorithms
 
@@ -48,10 +48,10 @@ Beyond the stable chapters, [7. Experimental algorithms](https://neo4j.com/docs/
 - [7.1. Procedures](https://neo4j.com/docs/graph-algorithms/current/experimental-procedures/)
 - [7.2. Centrality algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/centrality/)
 - [7.3. Community detection algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/community/)
-- [7.4. Path finding algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/pathfinding/) [found on archive](https://web.archive.org/web/20190923032500/https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/pathfinding/)
-- [7.5. Similarity algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/similarity/) [found on archive](https://web.archive.org/web/20190923030845/https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/similarity/)
-- [7.6. Link Prediction algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/linkprediction/) [found on archive](https://web.archive.org/web/20190923024317/https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/linkprediction/)
-- [7.7. Preprocessing functions and](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/preprocessing/) [found on archive](https://web.archive.org/web/20190923025919/https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/preprocessing/)
+- [7.4. Path finding algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/pathfinding/)
+- [7.5. Similarity algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/similarity/)
+- [7.6. Link Prediction algorithms](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/linkprediction/)
+- [7.7. Preprocessing functions and](https://neo4j.com/docs/graph-algorithms/current/experimental-algorithms/preprocessing/)
 
 ## Graph/GNN courses
 
