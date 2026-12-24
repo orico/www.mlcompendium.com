@@ -45,5 +45,3 @@ The ML Compendium article, by Dr. Ori Cohen
 Many thanks,
 
 Dr. Ori Cohen
-
-[My Website](https://www.oricohen.com/) | [Medium](https://medium.com/@cohenori) | [LinkedIn](https://www.linkedin.com/in/cohenori/) | [ML Compendium](http://www.mlcompendium.com/) | [Ops](ai-engineering/intro.md) | [State of GenAI](https://stateofgenai.com/) | [State Of MLOps](https://stateofmlops.com/) |
